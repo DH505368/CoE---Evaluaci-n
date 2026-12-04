@@ -5,3 +5,7 @@
 - Consultor Estadística Afore
 - Comercial
 - 30 años
+
+## Experiencia
+- Nula
+- CoE
