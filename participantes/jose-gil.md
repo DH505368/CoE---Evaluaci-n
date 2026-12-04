@@ -16,11 +16,11 @@
 - Excel VBA
 
 ## Aprendizajes del curso
-1. 
-2. 
-3. 
-4. 
-5. 
+1. Modelado de bases de datos
+2. Comandos de Git
+3. Flujo de trabajo con GitHub
+4. Modelo de DataLake comercial en Medallón
+5. Tipos de bases de Datos (Operativas y Analíticas)
 
 ## Objetivos con Git/GitHub
 - 
