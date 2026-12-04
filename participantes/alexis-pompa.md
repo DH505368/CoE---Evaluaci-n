@@ -1,4 +1,4 @@
-﻿# Nombre Apellido
+# Nombre Apellido
 
 ## Datos generales
 - Alexis Uriel Pompa Tejeda
@@ -25,7 +25,7 @@
 ## Objetivos con Git/GitHub
 - Versionar
 - Trabajo colaborativo
-La relaciÃ³n principal es uno a uno:
+La relación principal es uno a uno:
 
 - 1 borrador fuente en `docs/user-stories/inputs/US-XXX.md`.
 - 1 feature de Spec Kit en `specs/<NNN>-<slug>/`.
@@ -33,6 +33,6 @@ La relaciÃ³n principal es uno a uno:
 - 1 historia enriquecida en `docs/user-stories/enriched/US-XXX.md`.
 
 El consolidado no sustituye al borrador ni a los artefactos de Spec Kit: sirve
-como documento de conexiÃ³n para reducir contexto antes de invocar al agente 01.
+como documento de conexión para reducir contexto antes de invocar al agente 01.
 
-## Ãrbol de artefactos 1
+## Árbol de artefactos 1 Alexis
