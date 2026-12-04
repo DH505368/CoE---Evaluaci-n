@@ -1,0 +1,37 @@
+name: Validar PR
+
+on:
+  pull_request:
+    branches: [develop]
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validar nombre de rama
+        env:
+          BRANCH: ${{ github.head_ref }}
+        run: |
+          if [[ ! "$BRANCH" =~ ^feature/[a-z0-9]+(-[a-z0-9]+)+$ ]]; then
+            echo "La rama '$BRANCH' no cumple el patrón feature/nombre-apellido"
+            exit 1
+          fi
+
+      - name: Validar archivos modificados
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          files=$(git diff --name-only "$BASE" "$HEAD")
+          echo "$files"
+          while read -r f; do
+            [[ -z "$f" ]] && continue
+            if [[ ! "$f" =~ ^participantes/[a-z0-9]+_[a-z0-9]+\.md$ && "$f" != "CONTRIBUTORS.md" ]]; then
+              echo "Archivo no permitido: $f"
+              exit 1
+            fi
+          done <<< "$files"
