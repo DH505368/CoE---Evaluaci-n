@@ -6,6 +6,10 @@
 - **Área:** Data BI de Comercial
 - **Antigüedad en la empresa:** 3 meses
 
+## Experiencia
+- **Experiencia previa con control de versiones:** Por ahora, ninguno.
+
+
 ## Herramientas que utilizo
 - 
 - 
