@@ -19,3 +19,7 @@
 3. 
 4. 
 5. 
+
+## Objetivos con Git/GitHub
+- para trabajar de manera colaborativa
+- Para tener versiones por si tenemos algun problema
