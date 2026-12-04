@@ -23,5 +23,5 @@
 5. Tipos de bases de Datos (Operativas y Analíticas)
 
 ## Objetivos con Git/GitHub
-- 
-- 
+- Volver los proyectos más flexibles a cambios
+- Robustecer la documentación de los proyectos
