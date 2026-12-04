@@ -11,9 +11,9 @@
 - **Proyectos en los que has participado: Distribución de Carteras, Proyecciones, Desarrollo de Aplicación, Reportería** 
 
 ## Herramientas que utilizo
-- 
-- 
-- 
+- Python
+- Power BI
+- Excel VBA
 
 ## Aprendizajes del curso
 1. 
