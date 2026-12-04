@@ -11,9 +11,8 @@
 
 
 ## Herramientas que utilizo
-- 
-- 
-- 
+- Git y GitHub
+- Visual Studio Code
 
 ## Aprendizajes del curso
 1. 
