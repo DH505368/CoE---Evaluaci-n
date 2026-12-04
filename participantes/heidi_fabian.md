@@ -1,0 +1,23 @@
+# Heidi Fabián Martínez
+
+## Datos generales
+- **Nombre completo:** Heidi Fabián Martínez
+- **Rol:** Intern
+- **Área:** Data BI de Comercial
+- **Antigüedad en la empresa:** 3 meses
+
+## Herramientas que utilizo
+- 
+- 
+- 
+
+## Aprendizajes del curso
+1. 
+2. 
+3. 
+4. 
+5. 
+
+## Objetivos con Git/GitHub
+- 
+- 
