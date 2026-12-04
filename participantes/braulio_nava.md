@@ -14,6 +14,11 @@
 
 ## Herramientas que utilizo
 
+- VSC
+- Github Copilot
+- Microsoft Learning
+- Teams
+
 ## Aprendizajes del curso
 
 ## Objetivos con Git/GitHub
