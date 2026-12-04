@@ -15,12 +15,9 @@
 - Visual Studio Code
 
 ## Aprendizajes del curso
-1. 
-2. 
-3. 
-4. 
-5. 
-
+1. **Clonar y revisar** 
+2. **Ramas** 
+3. **Guardar cambios** 
 ## Objetivos con Git/GitHub
 - 
 - 
