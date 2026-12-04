@@ -28,3 +28,7 @@
 - Qué es Microsoft learning, jaja
 
 ## Objetivos con Git/GitHub
+
+- Control de versiones
+- Hacerlo de forma colaborativa
+- Mirar los cambios de distintos colaboradores
