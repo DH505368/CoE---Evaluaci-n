@@ -2,9 +2,9 @@
 
 ## Datos generales
 - Alexis Uriel Pompa Tejeda
-- Consultor EstadÃ­stica Afore
+- Consultor Estadística Afore
 - Comercial
-- 30 aÃ±os
+- 30 años
 
 ## Experiencia
 - Nula
@@ -25,6 +25,7 @@
 ## Objetivos con Git/GitHub
 - Versionar
 - Trabajo colaborativo
+
 La relación principal es uno a uno:
 
 - 1 borrador fuente en `docs/user-stories/inputs/US-XXX.md`.
@@ -35,4 +36,4 @@ La relación principal es uno a uno:
 El consolidado no sustituye al borrador ni a los artefactos de Spec Kit: sirve
 como documento de conexión para reducir contexto antes de invocar al agente 01.
 
-## Árbol de artefactos 1 Alexis
+## Árbol de artefactos
