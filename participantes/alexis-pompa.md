@@ -1,10 +1,10 @@
-# Nombre Apellido
+﻿# Nombre Apellido
 
 ## Datos generales
 - Alexis Uriel Pompa Tejeda
-- Consultor Estadística Afore
+- Consultor EstadÃ­stica Afore
 - Comercial
-- 30 años
+- 30 aÃ±os
 
 ## Experiencia
 - Nula
@@ -25,3 +25,14 @@
 ## Objetivos con Git/GitHub
 - Versionar
 - Trabajo colaborativo
+La relaciÃ³n principal es uno a uno:
+
+- 1 borrador fuente en `docs/user-stories/inputs/US-XXX.md`.
+- 1 feature de Spec Kit en `specs/<NNN>-<slug>/`.
+- 1 consolidado derivado en `docs/user-stories/inputs/US-XXX-spec-kit.md`.
+- 1 historia enriquecida en `docs/user-stories/enriched/US-XXX.md`.
+
+El consolidado no sustituye al borrador ni a los artefactos de Spec Kit: sirve
+como documento de conexiÃ³n para reducir contexto antes de invocar al agente 01.
+
+## Ãrbol de artefactos 1
