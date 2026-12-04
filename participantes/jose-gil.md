@@ -7,8 +7,8 @@
 - **Antigüedad en la empresa: 2 años** 
 
 ## Experiencia
-- **Experiencia previa con control de versiones:** 
-- **Proyectos en los que has participado:** 
+- **Experiencia previa con control de versiones: 0 años** 
+- **Proyectos en los que has participado: Distribución de Carteras, Proyecciones, Desarrollo de Aplicación, Reportería** 
 
 ## Herramientas que utilizo
 - 
