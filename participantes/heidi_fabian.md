@@ -19,5 +19,6 @@
 2. **Ramas** 
 3. **Guardar cambios** 
 ## Objetivos con Git/GitHub
-- 
-- 
+## Objetivos con Git/GitHub
+- Usar ramas y pull requests 
+- Resolver conflictos 
