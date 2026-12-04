@@ -21,3 +21,7 @@
 3. Como contibuir en proyectos
 4. crear una rama
 5. Si hackean BUC no hay tanto tema segun el teacher
+
+## Objetivos con Git/GitHub
+- Versionar
+- Trabajo colaborativo
