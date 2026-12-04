@@ -21,4 +21,10 @@
 
 ## Aprendizajes del curso
 
+- Paciencia, jajaja-
+- Visualizar correctamente errores en terminal
+- Agregar librería Github a VSC
+- Usar powershell dentro de VSC
+- Qué es Microsoft learning, jaja
+
 ## Objetivos con Git/GitHub
