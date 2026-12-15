@@ -5,3 +5,7 @@
 - **Rol: Consultor de estadistica** 
 - **Área: Comercial** 
 - **Antigüedad en la empresa: 8** 
+
+## Experiencia
+- **Experiencia previa con control de versiones:EIIIIIIIII** 
+- **Proyectos en los que has participado: Proyecto X-men**
