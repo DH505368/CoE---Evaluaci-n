@@ -1,0 +1,1008 @@
+                                       
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status         
+On branch feature/jose-gil
+Your branch is ahead of 'origin/develop' by 3 commits.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   jose-gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git commit -m "Se llena sección Aprendizajes del curso en participantes/jose-gil.md"
+[feature/jose-gil 02172a5] Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all                                                     
+* 02172a5 (HEAD -> feature/jose-gil) Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+* 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+* b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+* 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+* 615b5ba (origin/main, origin/develop, origin/HEAD, main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status                                                                          
+On branch feature/jose-gil
+Your branch is ahead of 'origin/develop' by 4 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   jose-gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git add jose-gil.md                                                                 
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status         
+On branch feature/jose-gil
+Your branch is ahead of 'origin/develop' by 4 commits.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   jose-gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git commit -m "Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md"
+[feature/jose-gil a3be436] Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all                                                       
+* a3be436 (HEAD -> feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+* 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+* 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+* b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+* 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+* 615b5ba (origin/main, origin/develop, origin/HEAD, main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git branch
+* feature/jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil       
+Enumerating objects: 22, done.
+Counting objects: 100% (22/22), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (20/20), done.
+Writing objects: 100% (20/20), 2.34 KiB | 798.00 KiB/s, done.
+Total 20 (delta 9), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (9/9), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'feature/jose-gil' on GitHub by visiting:
+remote:      https://github.com/DH505368/CoE---Evaluaci-n/pull/new/feature/jose-gil
+remote: 
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ * [new branch]      feature/jose-gil -> feature/jose-gil
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git fetch --all
+remote: Enumerating objects: 37, done.
+remote: Counting objects: 100% (37/37), done.
+remote: Compressing objects: 100% (22/22), done.
+remote: Total 32 (delta 14), reused 26 (delta 9), pack-reused 0 (from 0)
+Unpacking objects: 100% (32/32), 4.10 KiB | 37.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+ * [new branch]      feature/alexis-pompa -> origin/feature/alexis-pompa
+ * [new branch]      feature/braulio-nava -> origin/feature/braulio-nava
+   a3be436..ecb5446  feature/jose-gil     -> origin/feature/jose-gil
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status
+On branch feature/jose-gil
+Your branch is ahead of 'origin/develop' by 5 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all                                                       
+* 0323c5f (origin/feature/alexis-pompa) Objetivos
+* d6453d2 Aprendizajes
+* ca950b0 Herramienta
+* 955b049 Experiencia
+* c8ffe8d Datos generales
+| * ecb5446 (origin/feature/jose-gil) Cambio
+| * a3be436 (HEAD -> feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+| * a3590ff (origin/feature/braulio-nava) Delete participantes/borrador.txt
+| * 497b4da Title & General Data
+|/  
+* 615b5ba (origin/main, origin/develop, origin/HEAD, main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git checkout ecb5446
+Note: switching to 'ecb5446'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at ecb5446 Cambio
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status
+HEAD detached at ecb5446
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil       
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because a pushed branch tip is behind its remote
+hint: counterpart. If you want to integrate the remote changes, use 'git pull'
+hint: before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git fetch --all
+remote: Enumerating objects: 30, done.
+remote: Counting objects: 100% (30/30), done.
+remote: Compressing objects: 100% (15/15), done.
+remote: Total 22 (delta 9), reused 18 (delta 7), pack-reused 0 (from 0)
+Unpacking objects: 100% (22/22), 4.09 KiB | 64.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   0323c5f..6d05bbd  feature/alexis-pompa -> origin/feature/alexis-pompa
+   a3590ff..35d8a3f  feature/braulio-nava -> origin/feature/braulio-nava
+   615b5ba..f42f663  main                 -> origin/main
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because a pushed branch tip is behind its remote
+hint: counterpart. If you want to integrate the remote changes, use 'git pull'
+hint: before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git restore
+fatal: you must specify path(s) to restore
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git restore participants/jose-gil.md
+error: pathspec 'participants/jose-gil.md' did not match any file(s) known to git
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git restore jose-gil.md             
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status
+HEAD detached at ecb5446
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all     
+* 35d8a3f (origin/feature/braulio-nava) Herramientas que utilizo
+* 9c67fa3 experiencia
+| * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| *   2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| |\  
+| |/  
+|/|   
+* | a3590ff Delete participantes/borrador.txt
+* | 497b4da Title & General Data
+|/  
+| * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| * 8d48688 Cambio
+| * 4975ada Cambio
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+| * ecb5446 (HEAD, origin/feature/jose-gil) Cambio
+| * a3be436 (feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (origin/develop, main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git checkout a3be436
+Previous HEAD position was ecb5446 Cambio
+HEAD is now at a3be436 Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all
+* 35d8a3f (origin/feature/braulio-nava) Herramientas que utilizo
+* 9c67fa3 experiencia
+| * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| *   2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| |\  
+| |/  
+|/|   
+* | a3590ff Delete participantes/borrador.txt
+* | 497b4da Title & General Data
+|/  
+| * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| * 8d48688 Cambio
+| * 4975ada Cambio
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+| * ecb5446 (origin/feature/jose-gil) Cambio
+| * a3be436 (HEAD, feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (origin/develop, main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil    
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because a pushed branch tip is behind its remote
+hint: counterpart. If you want to integrate the remote changes, use 'git pull'
+hint: before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git checkout ecb5446                
+Previous HEAD position was a3be436 Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+HEAD is now at ecb5446 Cambio
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all 
+* 35d8a3f (origin/feature/braulio-nava) Herramientas que utilizo
+* 9c67fa3 experiencia
+| * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| *   2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| |\  
+| |/  
+|/|   
+* | a3590ff Delete participantes/borrador.txt
+* | 497b4da Title & General Data
+|/  
+| * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| * 8d48688 Cambio
+| * 4975ada Cambio
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+| * ecb5446 (HEAD, origin/feature/jose-gil) Cambio
+| * a3be436 (feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (origin/develop, main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status
+HEAD detached at ecb5446
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   jose-gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git add jose-gil.md
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git commit -m "Se agrega contenido agregado de Cambio"
+[detached HEAD fdbfac4] Se agrega contenido agregado de Cambio
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status
+HEAD detached from ecb5446
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all                
+* fdbfac4 (HEAD) Se agrega contenido agregado de Cambio
+* ecb5446 (origin/feature/jose-gil) Cambio
+* a3be436 (feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+* 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+* 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+* b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+* 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+| * 35d8a3f (origin/feature/braulio-nava) Herramientas que utilizo
+| * 9c67fa3 experiencia
+| | * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| |/| 
+|/|/  
+| * a3590ff Delete participantes/borrador.txt
+| * 497b4da Title & General Data
+|/  
+| * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| * 8d48688 Cambio
+| * 4975ada Cambio
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+* 615b5ba (origin/develop, main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil       
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because a pushed branch tip is behind its remote
+hint: counterpart. If you want to integrate the remote changes, use 'git pull'
+hint: before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git pull
+remote: Enumerating objects: 28, done.
+remote: Counting objects: 100% (28/28), done.
+remote: Compressing objects: 100% (13/13), done.
+remote: Total 20 (delta 9), reused 18 (delta 7), pack-reused 0 (from 0)
+Unpacking objects: 100% (20/20), 2.46 KiB | 32.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   615b5ba..b479ce2  develop              -> origin/develop
+   35d8a3f..0f2d58b  feature/braulio-nava -> origin/feature/braulio-nava
+ * [new branch]      feature/heidi-fabian -> origin/feature/heidi-fabian
+You are not currently on a branch.
+Please specify which branch you want to merge with.
+See git-pull(1) for details.
+
+    git pull <remote> <branch>
+
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all 
+* fdbfac4 (HEAD) Se agrega contenido agregado de Cambio
+* ecb5446 (origin/feature/jose-gil) Cambio
+* a3be436 (feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+* 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+* 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+* b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+* 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+| * b479ce2 (origin/develop) Codigo
+| | * 0f2d58b (origin/feature/braulio-nava) Cambio
+| | * b8d09ae Objetivos con Github
+| | * 3222955 aprendizajes del curso
+| | * 35d8a3f Herramientas que utilizo
+| | * 9c67fa3 experiencia
+| | | * 2c1d835 (origin/feature/heidi-fabian) feat: agrega perfil con datos generales
+| |_|/  
+|/| |   
+| | | * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| | | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| |_|/| 
+|/| |/  
+| | * a3590ff Delete participantes/borrador.txt
+| | * 497b4da Title & General Data
+| |/  
+|/|   
+| | * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| | * 8d48688 Cambio
+| | * 4975ada Cambio
+| |/  
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+* 615b5ba (main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because a pushed branch tip is behind its remote
+hint: counterpart. If you want to integrate the remote changes, use 'git pull'
+hint: before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status
+HEAD detached from ecb5446
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git commit -m "Final"
+HEAD detached from ecb5446
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status                      
+HEAD detached from ecb5446
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   jose-gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git add jose-gil.md
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status         
+HEAD detached from ecb5446
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   jose-gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git commit -m "Modificación"
+[detached HEAD 1beb687] Modificación
+ 1 file changed, 1 insertion(+)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git status                  
+HEAD detached from ecb5446
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git --rebase
+unknown option: --rebase
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git pull --rebase
+remote: Enumerating objects: 11, done.
+remote: Counting objects: 100% (11/11), done.
+remote: Compressing objects: 100% (5/5), done.
+remote: Total 8 (delta 4), reused 7 (delta 3), pack-reused 0 (from 0)
+Unpacking objects: 100% (8/8), 830 bytes | 21.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   2c1d835..d6a3b64  feature/heidi-fabian -> origin/feature/heidi-fabian
+You are not currently on a branch.
+Please specify which branch you want to rebase against.
+See git-pull(1) for details.
+
+    git pull <remote> <branch>
+
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git branch
+* (HEAD detached from ecb5446)
+  feature/jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git switch feature jose-gil
+fatal: only one reference expected
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git switch feature/jose-gil
+Warning: you are leaving 2 commits behind, not connected to
+any of your branches:
+
+  1beb687 Modificación
+  fdbfac4 Se agrega contenido agregado de Cambio
+
+If you want to keep them by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 1beb687
+
+Switched to branch 'feature/jose-gil'
+Your branch and 'origin/develop' have diverged,
+and have 5 and 6 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all 
+* d6a3b64 (origin/feature/heidi-fabian) se agregó herramientas
+* 8eb140c se agregó experiencia
+* 2c1d835 feat: agrega perfil con datos generales
+| * b479ce2 (origin/develop) Codigo
+| | * 0f2d58b (origin/feature/braulio-nava) Cambio
+| | * b8d09ae Objetivos con Github
+| | * 3222955 aprendizajes del curso
+| | * 35d8a3f Herramientas que utilizo
+| | * 9c67fa3 experiencia
+| | | * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| | | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| |_|/| 
+|/| |/  
+| | * a3590ff Delete participantes/borrador.txt
+| | * 497b4da Title & General Data
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all
+* d6a3b64 (origin/feature/heidi-fabian) se agregó herramientas
+* 8eb140c se agregó experiencia
+* 2c1d835 feat: agrega perfil con datos generales
+| * b479ce2 (origin/develop) Codigo
+| | * 0f2d58b (origin/feature/braulio-nava) Cambio
+| | * b8d09ae Objetivos con Github
+| | * 3222955 aprendizajes del curso
+| | * 35d8a3f Herramientas que utilizo
+| | * 9c67fa3 experiencia
+| | | * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| | | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| |_|/| 
+|/| |/  
+| | * a3590ff Delete participantes/borrador.txt
+| | * 497b4da Title & General Data
+| |/  
+|/|   
+| | * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| | * 8d48688 Cambio
+| | * 4975ada Cambio
+| |/  
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+| * ecb5446 (origin/feature/jose-gil) Cambio
+| * a3be436 (HEAD -> feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git fetch --all
+remote: Enumerating objects: 29, done.
+remote: Counting objects: 100% (29/29), done.
+remote: Compressing objects: 100% (14/14), done.
+remote: Total 24 (delta 11), reused 23 (delta 10), pack-reused 0 (from 0)
+Unpacking objects: 100% (24/24), 2.34 KiB | 36.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   0f2d58b..0bf3ef3  feature/braulio-nava -> origin/feature/braulio-nava
+ * [new branch]      feature/rosa-sanchez -> origin/feature/rosa-sanchez
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all
+* 0bf3ef3 (origin/feature/braulio-nava) Fase 3
+* 0f2d58b Cambio
+* b8d09ae Objetivos con Github
+* 3222955 aprendizajes del curso
+* 35d8a3f Herramientas que utilizo
+* 9c67fa3 experiencia
+| * d6a3b64 (origin/feature/heidi-fabian) se agregó herramientas
+| * 8eb140c se agregó experiencia
+| * 2c1d835 feat: agrega perfil con datos generales
+| | * 09aa6dc (origin/feature/rosa-sanchez) fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| | * a8c777d fese_2_agregue_objetivos
+| | * bdd35d9 fese_2_agregue_aprendizaje
+| | * 04700d2 fese_2_agregue herramiento que utilizo
+| | * 6777ae9 fese_2_agreguenota experiencia
+| |/  
+| | * b479ce2 (origin/develop) Codigo
+| | | * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| | | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| | |/| 
+| |/|/  
+| |/|   
+|/| |   
+* | | a3590ff Delete participantes/borrador.txt
+* | | 497b4da Title & General Data
+|/ /  
+| | * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| | * 8d48688 Cambio
+| | * 4975ada Cambio
+| |/  
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+| * ecb5446 (origin/feature/jose-gil) Cambio
+| * a3be436 (HEAD -> feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil       
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git checkout ecb5446
+Note: switching to 'ecb5446'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at ecb5446 Cambio
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git branch
+* (HEAD detached at ecb5446)
+  feature/jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git restore .
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git switch feature/jose-gil
+Previous HEAD position was ecb5446 Cambio
+Switched to branch 'feature/jose-gil'
+Your branch and 'origin/develop' have diverged,
+and have 5 and 6 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all 
+* 0bf3ef3 (origin/feature/braulio-nava) Fase 3
+* 0f2d58b Cambio
+* b8d09ae Objetivos con Github
+* 3222955 aprendizajes del curso
+* 35d8a3f Herramientas que utilizo
+* 9c67fa3 experiencia
+| * d6a3b64 (origin/feature/heidi-fabian) se agregó herramientas
+| * 8eb140c se agregó experiencia
+| * 2c1d835 feat: agrega perfil con datos generales
+| | * 09aa6dc (origin/feature/rosa-sanchez) fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| | * a8c777d fese_2_agregue_objetivos
+| | * bdd35d9 fese_2_agregue_aprendizaje
+| | * 04700d2 fese_2_agregue herramiento que utilizo
+| | * 6777ae9 fese_2_agreguenota experiencia
+| |/  
+| | * b479ce2 (origin/develop) Codigo
+| | | * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| | | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| | |/| 
+| |/|/  
+| |/|   
+|/| |   
+* | | a3590ff Delete participantes/borrador.txt
+* | | 497b4da Title & General Data
+|/ /  
+| | * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| | * 8d48688 Cambio
+| | * 4975ada Cambio
+| |/  
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+| * ecb5446 (origin/feature/jose-gil) Cambio
+| * a3be436 (HEAD -> feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git restore .
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all
+* 0bf3ef3 (origin/feature/braulio-nava) Fase 3
+* 0f2d58b Cambio
+* b8d09ae Objetivos con Github
+* 3222955 aprendizajes del curso
+* 35d8a3f Herramientas que utilizo
+* 9c67fa3 experiencia
+| * d6a3b64 (origin/feature/heidi-fabian) se agregó herramientas
+| * 8eb140c se agregó experiencia
+| * 2c1d835 feat: agrega perfil con datos generales
+| | * 09aa6dc (origin/feature/rosa-sanchez) fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| | * a8c777d fese_2_agregue_objetivos
+| | * bdd35d9 fese_2_agregue_aprendizaje
+| | * 04700d2 fese_2_agregue herramiento que utilizo
+| | * 6777ae9 fese_2_agreguenota experiencia
+| |/  
+| | * b479ce2 (origin/develop) Codigo
+| | | * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| | | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| | |/| 
+| |/|/  
+| |/|   
+|/| |   
+* | | a3590ff Delete participantes/borrador.txt
+* | | 497b4da Title & General Data
+|/ /  
+| | * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| | * 8d48688 Cambio
+| | * 4975ada Cambio
+| |/  
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+| * ecb5446 (origin/feature/jose-gil) Cambio
+| * a3be436 (HEAD -> feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git branch
+* feature/jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil       
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all 
+* 0bf3ef3 (origin/feature/braulio-nava) Fase 3
+* 0f2d58b Cambio
+* b8d09ae Objetivos con Github
+* 3222955 aprendizajes del curso
+* 35d8a3f Herramientas que utilizo
+* 9c67fa3 experiencia
+| * d6a3b64 (origin/feature/heidi-fabian) se agregó herramientas
+| * 8eb140c se agregó experiencia
+| * 2c1d835 feat: agrega perfil con datos generales
+| | * 09aa6dc (origin/feature/rosa-sanchez) fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| | * a8c777d fese_2_agregue_objetivos
+| | * bdd35d9 fese_2_agregue_aprendizaje
+| | * 04700d2 fese_2_agregue herramiento que utilizo
+| | * 6777ae9 fese_2_agreguenota experiencia
+| |/  
+| | * b479ce2 (origin/develop) Codigo
+| | | * f42f663 (origin/main, origin/HEAD) Delete participantes/braulio_nava.md
+| | | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| | |/| 
+| |/|/  
+| |/|   
+|/| |   
+* | | a3590ff Delete participantes/borrador.txt
+* | | 497b4da Title & General Data
+|/ /  
+| | * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| | * 8d48688 Cambio
+| | * 4975ada Cambio
+| |/  
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+| * ecb5446 (origin/feature/jose-gil) Cambio
+| * a3be436 (HEAD -> feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git fetch --origin
+error: unknown option `origin'
+usage: git fetch [<options>] [<repository> [<refspec>...]]
+   or: git fetch [<options>] <group>
+   or: git fetch --multiple [<options>] [(<repository> | <group>)...]
+   or: git fetch --all [<options>]
+
+    -v, --[no-]verbose    be more verbose
+    -q, --[no-]quiet      be more quiet
+    --[no-]all            fetch from all remotes
+    --[no-]set-upstream   set upstream for git pull/fetch
+    -a, --[no-]append     append to .git/FETCH_HEAD instead of overwriting
+    --[no-]atomic         use atomic transaction to update references
+    --[no-]upload-pack <path>
+                          path to upload pack on remote end
+    -f, --[no-]force      force overwrite of local reference
+    -m, --[no-]multiple   fetch from multiple remotes
+    -t, --[no-]tags       fetch all tags and associated objects
+    -n                    do not fetch all tags (--no-tags)
+    -j, --[no-]jobs <n>   number of submodules fetched in parallel
+    --[no-]prefetch       modify the refspec to place all refs within refs/prefetch/
+    -p, --[no-]prune      prune remote-tracking branches no longer on remote
+    -P, --[no-]prune-tags prune local tags no longer on remote and clobber changed tags
+    --[no-]recurse-submodules[=<on-demand>]
+                          control recursive fetching of submodules
+    --[no-]dry-run        dry run
+    --[no-]porcelain      machine-readable output
+    --[no-]write-fetch-head
+                          write fetched references to the FETCH_HEAD file
+    -k, --[no-]keep       keep downloaded pack
+    -u, --[no-]update-head-ok
+                          allow updating of HEAD ref
+    --[no-]progress       force progress reporting
+    --[no-]depth <depth>  deepen history of shallow clone
+    --[no-]shallow-since <time>
+                          deepen history of shallow repository based on time
+    --[no-]shallow-exclude <ref>
+                          deepen history of shallow clone, excluding ref
+    --[no-]deepen <n>     deepen history of shallow clone
+    --unshallow           convert to a complete repository
+    --refetch             re-fetch without negotiating common commits
+    --[no-]update-shallow accept refs that update .git/shallow
+    --refmap <refmap>     specify fetch refmap
+    -o, --[no-]server-option <server-specific>
+                          option to transmit
+    -4, --ipv4            use IPv4 addresses only
+    -6, --ipv6            use IPv6 addresses only
+    --[no-]negotiation-tip <revision>
+                          report that we have only objects reachable from this object
+    --[no-]negotiate-only do not fetch a packfile; instead, print ancestors of negotiation tips
+    --[no-]filter <args>  object filtering
+    --[no-]auto-maintenance
+                          run 'maintenance --auto' after fetching
+    --[no-]auto-gc        run 'maintenance --auto' after fetching
+    --[no-]show-forced-updates
+                          check for forced-updates on all updated branches
+    --[no-]write-commit-graph
+                          write the commit-graph after fetching
+    --[no-]stdin          accept refspecs from stdin
+
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git fetch --all   
+remote: Enumerating objects: 29, done.
+remote: Counting objects: 100% (29/29), done.
+remote: Compressing objects: 100% (15/15), done.
+remote: Total 19 (delta 7), reused 13 (delta 4), pack-reused 0 (from 0)
+Unpacking objects: 100% (19/19), 4.81 KiB | 47.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   d6a3b64..bb6961c  feature/heidi-fabian -> origin/feature/heidi-fabian
+   09aa6dc..ae8307e  feature/rosa-sanchez -> origin/feature/rosa-sanchez
+   f42f663..52d3d4c  main                 -> origin/main
+ * [new branch]      revert-2-feature/alexis-pompa -> origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all
+*   52d3d4c (origin/main, origin/HEAD) Merge pull request #3 from DH505368/revert-2-feature/alexis-pompa
+|\  
+| * cda0be6 (origin/revert-2-feature/alexis-pompa) Revert "Feature/alexis pompa"
+|/  
+*   966474e Merge pull request #2 from DH505368/feature/alexis-pompa
+|\  
+| * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| * 8d48688 Cambio
+| * 4975ada Cambio
+* | f42f663 Delete participantes/braulio_nava.md
+* |   2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+|\ \  
+| | | * bb6961c (origin/feature/heidi-fabian) Cambio
+| | | * 1cda23e agregué objetivos
+| | | * cc1ef9b agregué aprendizajes del curso
+| | | * d6a3b64 se agregó herramientas
+| | | * 8eb140c se agregó experiencia
+| | | * 2c1d835 feat: agrega perfil con datos generales
+| |_|/  
+|/| |   
+| | | * ae8307e (origin/feature/rosa-sanchez) Cambio
+| | | * 09aa6dc fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| | | * a8c777d fese_2_agregue_objetivos
+| | | * bdd35d9 fese_2_agregue_aprendizaje
+| | | * 04700d2 fese_2_agregue herramiento que utilizo
+| | | * 6777ae9 fese_2_agreguenota experiencia
+| |_|/  
+|/| |   
+| | | * 0bf3ef3 (origin/feature/braulio-nava) Fase 3
+| | | * 0f2d58b Cambio
+| | | * b8d09ae Objetivos con Github
+| | | * 3222955 aprendizajes del curso
+| | | * 35d8a3f Herramientas que utilizo
+| | | * 9c67fa3 experiencia
+| | |/  
+| |/|   
+| * | a3590ff Delete participantes/borrador.txt
+| * | 497b4da Title & General Data
+|/ /  
+| | * b479ce2 (origin/develop) Codigo
+| |/  
+| * 0323c5f Objetivos
+| * d6453d2 Aprendizajes
+| * ca950b0 Herramienta
+| * 955b049 Experiencia
+| * c8ffe8d Datos generales
+|/  
+| * ecb5446 (origin/feature/jose-gil) Cambio
+| * a3be436 (HEAD -> feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git pull --rebase
+remote: Enumerating objects: 7, done.
+remote: Counting objects: 100% (7/7), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 1), reused 3 (delta 1), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 440 bytes | 48.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   bb6961c..f64b36f  feature/heidi-fabian -> origin/feature/heidi-fabian
+Successfully rebased and updated refs/heads/feature/jose-gil.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git log --graph --oneline --all
+* 6d63338 (HEAD -> feature/jose-gil) Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+* bcc80d5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+* 43a1297 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+* bea608a Se llena secciónn de experiencia en articipantes/jose-gil.md
+* 06ad4a7 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+| *   f64b36f (origin/feature/heidi-fabian) Merge remote-tracking branch 'origin/develop' into feature/heidi-fabian
+| |\  
+| |/  
+|/|   
+* | b479ce2 (origin/develop) Codigo
+| * bb6961c Cambio
+| * 1cda23e agregué objetivos
+| * cc1ef9b agregué aprendizajes del curso
+| * d6a3b64 se agregó herramientas
+| * 8eb140c se agregó experiencia
+| * 2c1d835 feat: agrega perfil con datos generales
+| | *   52d3d4c (origin/main, origin/HEAD) Merge pull request #3 from DH505368/revert-2-feature/alexis-pompa
+| | |\  
+| | | * cda0be6 (origin/revert-2-feature/alexis-pompa) Revert "Feature/alexis pompa"
+| | |/  
+| | *   966474e Merge pull request #2 from DH505368/feature/alexis-pompa
+| | |\  
+| | | * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| | | * 8d48688 Cambio
+| | | * 4975ada Cambio
+| |_|/  
+|/| |   
+* | | 0323c5f Objetivos
+* | | d6453d2 Aprendizajes
+* | | ca950b0 Herramienta
+* | | 955b049 Experiencia
+* | | c8ffe8d Datos generales
+|/ /  
+| * f42f663 Delete participantes/braulio_nava.md
+| * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+|/| 
+| | * ae8307e (origin/feature/rosa-sanchez) Cambio
+| | * 09aa6dc fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| | * a8c777d fese_2_agregue_objetivos
+| | * bdd35d9 fese_2_agregue_aprendizaje
+| | * 04700d2 fese_2_agregue herramiento que utilizo
+| | * 6777ae9 fese_2_agreguenota experiencia
+| |/  
+|/|   
+| | * 0bf3ef3 (origin/feature/braulio-nava) Fase 3
+| | * 0f2d58b Cambio
+| | * b8d09ae Objetivos con Github
+| | * 3222955 aprendizajes del curso
+| | * 35d8a3f Herramientas que utilizo
+| | * 9c67fa3 experiencia
+| |/  
+| * a3590ff Delete participantes/borrador.txt
+| * 497b4da Title & General Data
+|/  
+| * ecb5446 (origin/feature/jose-gil) Cambio
+| * a3be436 Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+|/  
+* 615b5ba (main) Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil       
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git pull
+Already up to date.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes> git push origin feature/jose-gil
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        feature/jose-gil -> feature/jose-gil (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\JG505163\Downloads\examen_coe\CoE---Evaluaci-n\participantes>
