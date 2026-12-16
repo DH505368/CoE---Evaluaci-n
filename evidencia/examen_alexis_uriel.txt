@@ -1,0 +1,391 @@
+Ramas remotas:
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/main
+
+Rama actual: 
+
+On branch feature/alexis-pompa
+Your branch is up to date with 'origin/develop'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Estatus:
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+
+
+No puse más status por que no leí todo al principio entonces la instrucccion la ví ya casi hasta el final
+
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 4 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+
+
+
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 5 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+
+
+###################################################
+###################################################
+
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/main
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git switch origin/develop               
+fatal: a branch is expected, got remote branch 'origin/develop'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git switch -c feature/alexis-pompa origin/develop         
+branch 'feature/alexis-pompa' set up to track 'origin/develop'.
+Switched to a new branch 'feature/alexis-pompa'
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git status
+On branch feature/alexis-pompa
+Your branch is up to date with 'origin/develop'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git add alexis-pompa.md
+fatal: pathspec 'alexis-pompa.md' did not match any files
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> cd participantes
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git add alexis-pompa.md
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git commit -m "Datos generales"
+[feature/alexis-pompa c8ffe8d] Datos generales
+ 1 file changed, 7 insertions(+)
+ create mode 100644 participantes/alexis-pompa.md
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git push feature/alexis-pompa  
+fatal: 'feature/alexis-pompa' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git push origin/feature/alexis-pompa
+fatal: 'origin/feature/alexis-pompa' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git push                  
+fatal: The upstream branch of your current branch does not match
+the name of your current branch.  To push to the upstream branch
+on the remote, use
+
+    git push origin HEAD:develop
+
+To push to the branch of the same name on the remote, use
+
+    git push origin HEAD
+
+To choose either option permanently, see push.default in 'git help config'.
+
+To avoid automatically configuring an upstream branch when its name
+won't match the local branch, see option 'simple' of branch.autoSetupMerge
+in 'git help config'.
+
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git status
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git add alexis-pompa.md   
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git commit -m "Experiencia"         
+[feature/alexis-pompa 955b049] Experiencia
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git push                  
+fatal: The upstream branch of your current branch does not match
+the name of your current branch.  To push to the upstream branch
+on the remote, use
+
+    git push origin HEAD:develop
+
+To push to the branch of the same name on the remote, use
+
+    git push origin HEAD
+
+To choose either option permanently, see push.default in 'git help config'.
+
+To avoid automatically configuring an upstream branch when its name
+won't match the local branch, see option 'simple' of branch.autoSetupMerge
+in 'git help config'.
+
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git push origin HEAD
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (8/8), done.
+Writing objects: 100% (8/8), 777 bytes | 777.00 KiB/s, done.
+Total 8 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'feature/alexis-pompa' on GitHub by visiting:
+remote:      https://github.com/DH505368/CoE---Evaluaci-n/pull/new/feature/alexis-pompa
+remote: 
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ * [new branch]      HEAD -> feature/alexis-pompa
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git status          
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   alexis-pompa.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git add alexis-pompa.md
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git commit -m "Herramienta"
+[feature/alexis-pompa ca950b0] Herramienta
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git push origin HEAD      
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 444 bytes | 444.00 KiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   955b049..ca950b0  HEAD -> feature/alexis-pompa
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git status
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 3 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git add alexis-pompa.md   
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git commit -m "Aprendizajes"
+[feature/alexis-pompa d6453d2] Aprendizajes
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git status
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 4 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git add alexis-pompa.md   
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git commit -m "Objetivos" 
+[feature/alexis-pompa 0323c5f] Objetivos
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git push origin HEAD      
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (8/8), done.
+Writing objects: 100% (8/8), 970 bytes | 970.00 KiB/s, done.
+Total 8 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   ca950b0..0323c5f  HEAD -> feature/alexis-pompa
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git status
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 5 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git branch -a
+* feature/alexis-pompa
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/main
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git fetch --all
+remote: Enumerating objects: 55, done.
+remote: Counting objects: 100% (55/55), done.
+remote: Compressing objects: 100% (32/32), done.
+remote: Total 50 (delta 21), reused 43 (delta 17), pack-reused 0 (from 0)
+Unpacking objects: 100% (50/50), 8.17 KiB | 39.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   0323c5f..6d05bbd  feature/alexis-pompa -> origin/feature/alexis-pompa
+ * [new branch]      feature/braulio-nava -> origin/feature/braulio-nava
+ * [new branch]      feature/jose-gil     -> origin/feature/jose-gil
+   615b5ba..f42f663  main                 -> origin/main
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git status
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 5 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git pull origin/develop
+fatal: 'origin/develop' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git pull origin                           
+remote: Enumerating objects: 7, done.
+remote: Counting objects: 100% (7/7), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 4 (delta 2), reused 4 (delta 2), pack-reused 0 (from 0)
+Unpacking objects: 100% (4/4), 423 bytes | 15.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   9c67fa3..35d8a3f  feature/braulio-nava -> origin/feature/braulio-nava
+Already up to date.
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git switch develop
+branch 'develop' set up to track 'origin/develop'.
+Switched to a new branch 'develop'
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes>             git pull origin   
+Already up to date.
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git switch feature/alexis-pompa
+Switched to branch 'feature/alexis-pompa'
+Your branch is ahead of 'origin/develop' by 5 commits.
+  (use "git push" to publish your local commits)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git status
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 5 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> ls
+
+
+    Directorio: C:\Users\AP505980\OneDrive - 
+    Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes
+
+
+Mode                 LastWriteTime         Length Name                        
+----                 -------------         ------ ----                        
+-a---l     04/12/2026  01:06 p. m.            491 alexis-pompa.md             
+-a---l     04/12/2026  12:10 p. m.            382 PLANTILLA.md                
+
+
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git add alexis-pompa.md        
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git commit -m "Codigo"         
+[feature/alexis-pompa b479ce2] Codigo
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git push origin HEAD           
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        HEAD -> feature/alexis-pompa (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git status
+On branch feature/alexis-pompa
+Your branch is ahead of 'origin/develop' by 6 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git push origin HEAD:develop
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 388 bytes | 388.00 KiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   615b5ba..b479ce2  HEAD -> develop
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git pull origin HEAD:develop   
+From https://github.com/DH505368/CoE---Evaluaci-n
+   615b5ba..f42f663  HEAD       -> develop
+Merge made by the 'ort' strategy.
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git switch main
+M       CONTRIBUTORS.md
+Switched to branch 'main'
+Your branch is behind 'origin/main' by 4 commits, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git branch -a
+  develop
+  feature/alexis-pompa
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/jose-gil
+  remotes/origin/main
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> git add CONTRIBUTORS.md
+fatal: pathspec 'CONTRIBUTORS.md' did not match any files
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> cd .
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n\participantes> cd ..
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git add CONTRIBUTORS.md
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git commit -m "Contibutors" 
+[main b5a78e9] Contibutors
+ 1 file changed, 1 insertion(+)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git push origin HEAD        
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ ! [rejected]        HEAD -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git pull origin HEAD:develop
+Merge made by the 'ort' strategy.                                             git add CONTRIBUTORS.md     ve - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> 
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n> git commit -m "Contibutors" 
+On branch main
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\AP505980\OneDrive - Profuturo\Documentos\GITHUB\CoE---Evaluaci-n>
