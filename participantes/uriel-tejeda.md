@@ -14,3 +14,10 @@
 - A
 - B
 - C 
+
+## Aprendizajes del curso
+1. Z
+2. Y
+3. X
+4. W
+5. V
