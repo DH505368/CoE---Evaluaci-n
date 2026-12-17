@@ -6,3 +6,6 @@
 - Comercial
 - 30 años
 
+## Experiencia
+- Nula
+- CoE
