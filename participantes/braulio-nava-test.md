@@ -25,3 +25,5 @@
 - A no reprobar exámenes :(
 
 ## Objetivos con Git/GitHub
+
+- Aprender, aiuda
