@@ -21,4 +21,7 @@
 
 ## Aprendizajes del curso
 
+- Manejo de estrés, jaja
+- A no reprobar exámenes :(
+
 ## Objetivos con Git/GitHub
