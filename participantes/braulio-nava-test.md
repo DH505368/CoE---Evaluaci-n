@@ -14,6 +14,11 @@
 
 ## Herramientas que utilizo
 
+- VSC
+- Git
+- Copilot
+- Libros PDF, jeje
+
 ## Aprendizajes del curso
 
 ## Objetivos con Git/GitHub
