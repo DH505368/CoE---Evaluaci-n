@@ -6,3 +6,7 @@
 - **Área:** holaoholaoaaa
 - **Antigüedad en la empresa:** 2 años 
 
+## Experiencia
+- **Experiencia previa con control de versiones:**   hahahahahhaha
+- **Proyectos en los que has participado:** maaakakkaka
+
