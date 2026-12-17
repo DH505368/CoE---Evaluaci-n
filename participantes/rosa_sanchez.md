@@ -35,3 +35,5 @@ El consolidado no sustituye al borrador ni a los artefactos de Spec Kit: sirve
 como documento de conexión para reducir contexto antes de invocar al agente 01.
 
 ## Árbol de artefactos
+
+Jeje, aquí estuvo el JOvenciTO
