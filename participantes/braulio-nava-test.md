@@ -9,8 +9,8 @@
 
 ## Experiencia
 
-- **Experiencia previa con control de versiones:**
-- **Proyectos en los que has participado:**
+- **Experiencia previa con control de versiones: No ai, no existe**
+- **Proyectos en los que has participado: CoE**
 
 ## Herramientas que utilizo
 
