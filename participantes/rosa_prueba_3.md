@@ -13,3 +13,10 @@
 - chat gpt
 - brau brau brau...!!
 - 
+## Aprendizajes del curso
+1. ha estar en estres
+2. ksksksk
+3. sksksls
+4. skskkss
+5. 
+
