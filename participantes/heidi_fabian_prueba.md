@@ -20,3 +20,15 @@
 - SQL
 - Visual Studio Code
 - Git y GitHub
+
+## Aprendizajes del curso
+
+1. **Introducción a Git:** Aprendí que Git es una herramienta que permite controlar las versiones de los archivos y registrar los cambios realizados en un proyecto.
+
+2. **Repositorios y ramas:** Aprendí a trabajar con repositorios locales y remotos, así como a crear ramas para desarrollar cambios sin afectar la rama principal.
+
+3. **Commits:** Aprendí a utilizar git add y git commit para preparar y registrar los cambios de mis archivos.
+
+4. **Trabajo con GitHub:** Aprendí a utilizar git push para publicar mis commits en GitHub y compartir mi trabajo.
+
+5. **Colaboración:** Aprendí que los Pull Requests permiten solicitar la revisión de nuestros cambios antes de integrarlos a una rama compartida.
