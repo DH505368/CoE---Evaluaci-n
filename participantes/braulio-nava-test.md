@@ -1,3 +1,6 @@
+
+jaja
+
 # Nombre Apellido
 
 ## Datos generales
@@ -27,5 +30,4 @@
 ## Objetivos con Git/GitHub
 
 - Aprender, aiuda
-
-- Se supone que este es el cambio que debo descargar y volver a subir 
+- Se supone que este es el cambio que debo descargar y volver a subir
