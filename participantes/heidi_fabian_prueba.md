@@ -32,3 +32,15 @@
 4. **Trabajo con GitHub:** Aprendí a utilizar git push para publicar mis commits en GitHub y compartir mi trabajo.
 
 5. **Colaboración:** Aprendí que los Pull Requests permiten solicitar la revisión de nuestros cambios antes de integrarlos a una rama compartida.
+
+## Objetivos con Git/GitHub
+
+- Aprender a utilizar Git y GitHub de manera independiente para gestionar las versiones de mis proyectos.
+
+- Mejorar mis habilidades para trabajar con ramas, commits y repositorios compartidos.
+
+- Comprender cómo utilizar Pull Requests para colaborar con otras personas y revisar cambios antes de integrarlos.
+
+- Aprender a resolver conflictos de merge cuando dos personas modifican un mismo archivo.
+
+- Aplicar Git y GitHub en proyectos relacionados con análisis de datos y Business Intelligence.
