@@ -15,4 +15,7 @@ git add .
 git branch
 git switch -c
 
+## Código del día
+COE-EVAL2-7K4Q
 
+SI NO LO TERMINAN, DEBEN CHILAQUILES
