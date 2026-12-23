@@ -18,3 +18,9 @@ José Gil
 |git push|enviar cambios del repo local al remoto|
 |git commit|hacer commit sobre los cambios agregados a la zona de staging|
 <!-- Mínimo 5 comandos -->
+
+
+## Código del día
+COE-EVAL2-7K4Q
+
+SI NO LO TERMINAN, DEBEN CHILAQUILES
