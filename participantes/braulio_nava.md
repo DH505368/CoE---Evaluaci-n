@@ -16,4 +16,6 @@
 |git branch -vv| Yo lo uso para ver en qué rama local estoy y a cual sigue en el remoto, no sé si tenga otra función, yo lo uso pa eso nomás|
 |git status | Mi mejor amigo, jaja. Para ver que ha cambiado o que falta agregar al commit, también muestra en que rama estoy y si está al día con la remota |
 | git branch -u rama-que-quiero-seguir | Así configuro yo el upstream |
-<!-- Mínimo 5 comandos -->
+
+## Código del día 
+COE-EVAL2-7K4Q
