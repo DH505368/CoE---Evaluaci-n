@@ -16,14 +16,21 @@ La evaluación es **cronometrada**. Lo que no esté publicado en GitHub al minut
 > **Consejo:** las preguntas de razonamiento se responden en el PR. Léelas desde el inicio y ve anotando tus ideas en `notas.txt` mientras trabajas.
 
 ## Reglas
-- No se permite push directo a `main` ni `develop`. Todo entra por Pull Request **hacia `develop`**.
+- No se permite push directo a `main`, `develop` ni `develop-old`. Todo entra por Pull Request **hacia `develop`**.
 - **No hagas merge de tu propio PR**: lo revisa e integra el instructor.
 - No se permite `git push --force` ni subir tu trabajo a una rama distinta de la tuya.
 - Tu rama debe llamarse `feature/eval2-nombre-apellido` (minúsculas, sin acentos).
 - Lo único que tú agregas o modificas en tu PR es `participantes/nombre_apellido.md` (y `CONTRIBUTORS.md` solo si haces el reto extra). Además puede aparecer lo que integres del cambio del instructor en la Fase 3.
 - Cada mensaje de commit debe describir claramente el cambio que contiene.
 
-> Un PR hacia `main`, un merge de tu propio PR o un push directo a `main`/`develop` anulan el criterio de PR de la rúbrica.
+> Un PR hacia `main` o `develop-old`, un merge de tu propio PR o un push directo a `main`/`develop`/`develop-old` anulan el criterio de PR de la rúbrica.
+
+## Ramas del repositorio
+| Rama | Uso en esta evaluación |
+|---|---|
+| `develop` | Rama base de la segunda evaluación. De aquí creas tu rama y hacia aquí abres tu PR. |
+| `develop-old` | Conserva el estado de la primera evaluación. Es **solo de consulta**: no crees ramas desde ella, no la integres en tu rama y no abras PR hacia ella. |
+| `main` | No se usa en esta evaluación. |
 
 ## Instrucciones de trabajo
 - **Todo se realiza en una sola terminal**, sin interfaces gráficas de Git. No la cierres ni la limpies durante la evaluación.
@@ -84,12 +91,13 @@ El instructor anunciará que publicó el **código del día** en el repositorio 
 14. Escribe en la sección **Código del día** el código que encontraste, haz commit y sube tu rama. Si Git rechaza el push, resuélvelo sin forzar y sin subir a otra rama.
 
 ### Fase 4: Entrega y cierre (min 45–60)
-15. Antes de abrir el PR, usa el historial para confirmar dos cosas:
-    - Que tu rama contiene el último commit de `origin/develop`.
-    - Qué commits tiene tu rama que `origin/develop` no tiene.
+15. Antes de abrir el PR, actualiza la información del remoto y revisa el historial para confirmar tres cosas. Anota en `notas.txt` lo que encontraste:
+    - **Último commit de `develop`:** consulta cuál es el último commit de `origin/develop` y anota su hash. Comprueba que ese mismo hash aparece en el historial de tu rama. Si no aparece, `develop` avanzó: intégralo en tu rama antes de continuar.
+    - **Tus commits:** en el historial gráfico de todas las ramas, identifica qué commits existen en tu rama y todavía no están en `develop`. Anota sus hashes y mensajes.
+    - **Nada pendiente:** confirma que tu rama local no tiene commits sin subir a su rama remota.
 16. Abre **tú mismo** un Pull Request **hacia `develop`** con el título `Evaluación 2 - Nombre Apellido`. Revisa la base antes de crearlo. En la descripción incluye:
     - Las respuestas a las preguntas de razonamiento.
-    - La salida de las dos verificaciones del paso 15.
+    - Lo que confirmaste en el paso 15: el hash del último commit de `develop` y la lista de tus commits.
     - La salida de `git log --oneline --graph --all`, como texto en un bloque de código, donde se vea la integración del cambio del instructor.
     - El contenido de tu `notas.txt`.
 17. Cuando el instructor integre tu PR, actualiza tu `develop` local, borra tu rama local ya integrada y depura las referencias a ramas remotas que ya no existen.
@@ -121,6 +129,6 @@ Agrega tu nombre en `CONTRIBUTORS.md` **justo debajo** del comentario. Como todo
 | 8 | PR hacia `develop` abierto por ti, sin merge propio ni push directo | 10 |
 | 9 | Limpieza: `develop` actualizado, rama local borrada y referencias depuradas | 5 |
 | 10 | Preguntas de razonamiento (2 pts c/u) | 10 |
-| 11 | Evidencia en el PR: verificaciones del paso 15, historial gráfico y `notas.txt` | 5 |
+| 11 | Evidencia en el PR: lo confirmado en el paso 15, historial gráfico y `notas.txt` | 5 |
 | | **Extra:** conflicto en `CONTRIBUTORS.md` resuelto en terminal | +10 |
 
