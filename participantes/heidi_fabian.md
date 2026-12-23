@@ -20,3 +20,8 @@ git branch -vv: Cuando quiero comprobar qué rama remota sigue mi rama local.
 git restore --staged: Cuando necesito sacar un archivo del área de preparación sin borrarlo.
 git merge origin/develop: Cuando necesito integrar los cambios de develop en mi rama.
 git push origin: Cuando quiero publicar mis commits en GitHub.
+
+## Código del día
+COE-EVAL2-7K4Q
+
+SI NO LO TERMINAN, DEBEN CHILAQUILES
