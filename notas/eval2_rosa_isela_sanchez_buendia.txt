@@ -1,0 +1,451 @@
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB> git clone https://github.com/DH505368/CoE---Evaluaci-n.git
+Cloning into 'CoE---Evaluaci-n'...
+remote: Enumerating objects: 338, done.
+remote: Counting objects: 100% (153/153), done.
+remote: Compressing objects: 100% (53/53), done.
+remote: Total 338 (delta 118), reused 104 (delta 99), pack-reused 185 (from 1)
+Receiving objects: 100% (338/338), 103.64 KiB | 1.62 MiB/s, done.
+Resolving deltas: 100% (185/185), done.
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB> dir
+
+
+    Directorio: C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB
+
+
+Mode                 LastWriteTime         Length Name                                                                                                           
+----                 -------------         ------ ----                                                                                                           
+d-----     23/12/2026  10:15 a. m.                CoE---Evaluaci-n                                                                                               
+dar--l     23/12/2026  09:35 a. m.                practica-git                                                                                                   
+
+
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB> cd CoE---Evaluaci-n
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git branch --show-current
+main
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+  origin/revert-2-feature/alexis-pompa
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git switch develop
+Deletion of directory '.github/agents' failed. Should I try again? (y/n) n
+Deletion of directory '.github/workflows' failed. Should I try again? (y/n) n
+Deletion of directory 'evaluaciones' failed. Should I try again? (y/n) n
+Deletion of directory 'evidencia' failed. Should I try again? (y/n) n
+Deletion of directory 'participantes' failed. Should I try again? (y/n) n
+Updating files: 100% (22/22), done.
+branch 'develop' set up to track 'origin/develop'.
+Switched to a new branch 'develop'
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git branch -vv
+* develop 7677971 [origin/develop] Examen 2
+  main    64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git diff develop origin/develop    
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git switch -c feature/eval2-rosa-sanchez origin/develop
+branch 'feature/eval2-rosa-sanchez' set up to track 'origin/develop'.
+Switched to a new branch 'feature/eval2-rosa-sanchez'
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git branch -vv                                         
+  develop                    7677971 [origin/develop] Examen 2
+* feature/eval2-rosa-sanchez 7677971 [origin/develop] Examen 2
+  main                       64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status                                             
+On branch feature/eval2-rosa-sanchez
+Your branch is up to date with 'origin/develop'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+        participantes/
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch feature/eval2-rosa-sanchez
+Your branch is up to date with 'origin/develop'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+        participantes/
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git add participantes/
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status            
+On branch feature/eval2-rosa-sanchez
+Your branch is up to date with 'origin/develop'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   participantes/rosa_sanchez.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git commit -m"cree un archivo md, donde voy a ir llevando varias secciones de mis datos"
+[feature/eval2-rosa-sanchez ceff351] cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+ 1 file changed, 5 insertions(+)
+ create mode 100644 participantes/rosa_sanchez.md
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch feature/eval2-rosa-sanchez
+Your branch is ahead of 'origin/develop' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git push -u origin feature/eval2-rosa-sanchez                    
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 22 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 501 bytes | 167.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'feature/eval2-rosa-sanchez' on GitHub by visiting:
+remote:      https://github.com/DH505368/CoE---Evaluaci-n/pull/new/feature/eval2-rosa-sanchez
+remote: 
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ * [new branch]      feature/eval2-rosa-sanchez -> feature/eval2-rosa-sanchez
+branch 'feature/eval2-rosa-sanchez' set up to track 'origin/feature/eval2-rosa-sanchez'.
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git branch -vv                                                              
+  develop                    7677971 [origin/develop] Examen 2
+* feature/eval2-rosa-sanchez ceff351 [origin/feature/eval2-rosa-sanchez] cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+  main                       64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch feature/eval2-rosa-sanchez
+Your branch is up to date with 'origin/feature/eval2-rosa-sanchez'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status                                
+On branch feature/eval2-rosa-sanchez                                                       
+Your branch is up to date with 'origin/feature/eval2-rosa-sanchez'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/rosa_sanchez.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git add participantes/rosa_sanchez.md
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git commit -m"agregue otra seccion de lo que aprendi al archivo md"
+[feature/eval2-rosa-sanchez 88d95bb] agregue otra seccion de lo que aprendi al archivo md
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 22 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 637 bytes | 212.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   ceff351..88d95bb  feature/eval2-rosa-sanchez -> feature/eval2-rosa-sanchez
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch feature/eval2-rosa-sanchez
+Your branch is up to date with 'origin/feature/eval2-rosa-sanchez'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git add .                                                                   
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status 
+On branch feature/eval2-rosa-sanchez
+Your branch is up to date with 'origin/feature/eval2-rosa-sanchez'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   notas.txt
+        modified:   participantes/rosa_sanchez.md
+
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git restore --staged notas.txt
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch feature/eval2-rosa-sanchez
+Your branch is up to date with 'origin/feature/eval2-rosa-sanchez'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/rosa_sanchez.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git commit -m"agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tranqui"
+[feature/eval2-rosa-sanchez fcebca0] agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tranqui
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch feature/eval2-rosa-sanchez
+Your branch is ahead of 'origin/feature/eval2-rosa-sanchez' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 22 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 849 bytes | 424.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   88d95bb..fcebca0  feature/eval2-rosa-sanchez -> feature/eval2-rosa-sanchez
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch feature/eval2-rosa-sanchez
+Your branch is up to date with 'origin/feature/eval2-rosa-sanchez'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git fetch origin
+remote: Enumerating objects: 48, done.
+remote: Counting objects: 100% (48/48), done.
+remote: Compressing objects: 100% (31/31), done.
+remote: Total 47 (delta 17), reused 34 (delta 4), pack-reused 0 (from 0)
+Unpacking objects: 100% (47/47), 5.09 KiB | 12.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   7677971..6f97088  develop                -> origin/develop
+ * [new branch]      feature/eval2-alexis-pompa -> origin/feature/eval2-alexis-pompa
+ * [new branch]      feature/eval2-braulio-nava -> origin/feature/eval2-braulio-nava
+ * [new branch]      feature/eval2-heidi-fabian -> origin/feature/eval2-heidi-fabian
+ * [new branch]      feature/eval2-jose-gil -> origin/feature/eval2-jose-gil
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git branch -vv                                                              
+  develop                    7677971 [origin/develop: behind 1] Examen 2
+* feature/eval2-rosa-sanchez fcebca0 [origin/feature/eval2-rosa-sanchez] agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tranqui
+  main                       64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git log --oneline feature/eval2-rosa-sanchez..origin/develop
+6f97088 (origin/develop) Codigo del día
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git diff feature/eval2-rosa-sanchez origin/develop
+diff --git a/CODIGO_DEL_DIA.md b/CODIGO_DEL_DIA.md
+new file mode 100644
+index 0000000..a088fca
+--- /dev/null
++++ b/CODIGO_DEL_DIA.md
+@@ -0,0 +1,4 @@
++## Código del día
++COE-EVAL2-7K4Q
++
++SI NO LO TERMINAN, DEBEN CHILAQUILES
+\ No newline at end of file
+diff --git a/participantes/rosa_sanchez.md b/participantes/rosa_sanchez.md
+deleted file mode 100644
+index ccbe0eb..0000000
+--- a/participantes/rosa_sanchez.md
++++ /dev/null
+@@ -1,20 +0,0 @@
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git branch -vv                                              
+  develop                    7677971 [origin/develop: behind 1] Examen 2
+* feature/eval2-rosa-sanchez fcebca0 [origin/feature/eval2-rosa-sanchez] agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tranqui
+  main                       64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git merge origin/develop --no-edit         
+Merge made by the 'ort' strategy.
+ CODIGO_DEL_DIA.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+ create mode 100644 CODIGO_DEL_DIA.md
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git diff feature/eval2-rosa-sanchez origin/develop
+diff --git a/participantes/rosa_sanchez.md b/participantes/rosa_sanchez.md
+deleted file mode 100644
+index ccbe0eb..0000000
+--- a/participantes/rosa_sanchez.md
++++ /dev/null
+@@ -1,20 +0,0 @@
+-Rosa Isela Sanchez Buendia 
+-
+-## Datos generales
+-- Usuario de GitHub: RS505035
+-- Rama de trabajo: feature/eval2-rosa-sanchez
+-
+-## Lo que aprendí de la primera evaluación
+-<!-- Dos errores (tuyos o que viste en el grupo) y el comando que los habría evitado -->
+-que no estaba leyendo correctamente
+-que no entendia bien como espeficiar a donde queria apuntar mis cambios 
+-no enetnedia bien la estructura de commit 
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch feature/eval2-rosa-sanchez
+Your branch is ahead of 'origin/feature/eval2-rosa-sanchez' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git branch -r                                               
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/eval2-alexis-pompa
+  origin/feature/eval2-braulio-nava
+  origin/feature/eval2-heidi-fabian
+  origin/feature/eval2-jose-gil
+  origin/feature/eval2-rosa-sanchez
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git diff feature/eval2-rosa-sanchez origin/feature/eval2-rosa-sanchez
+diff --git a/CODIGO_DEL_DIA.md b/CODIGO_DEL_DIA.md
+deleted file mode 100644
+index a088fca..0000000
+--- a/CODIGO_DEL_DIA.md
++++ /dev/null
+@@ -1,4 +0,0 @@
+-## Código del día
+-COE-EVAL2-7K4Q
+-
+-SI NO LO TERMINAN, DEBEN CHILAQUILES
+\ No newline at end of file
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> push
+push : El término 'push' no se reconoce como nombre de un cmdlet, función, archivo de script o programa ejecutable. Compruebe si escribió correctamente el 
+nombre o, si incluyó una ruta de acceso, compruebe que dicha ruta es correcta e inténtelo de nuevo.
+En línea: 1 Carácter: 1
++ push
++ ~~~~
+    + CategoryInfo          : ObjectNotFound: (push:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git push                                                             
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 22 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (2/2), 360 bytes | 360.00 KiB/s, done.
+Total 2 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   fcebca0..72f4afb  feature/eval2-rosa-sanchez -> feature/eval2-rosa-sanchez
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git diff feature/eval2-rosa-sanchez origin/feature/eval2-rosa-sanchez
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git status
+On branch feature/eval2-rosa-sanchez
+Your branch is up to date with 'origin/feature/eval2-rosa-sanchez'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git log --oneline --graph --all
+*   72f4afb (HEAD -> feature/eval2-rosa-sanchez, origin/feature/eval2-rosa-sanchez) Merge remote-tracking branch 'origin/develop' into feature/eval2-rosa-sanchez
+|\  
+| * 6f97088 (origin/develop) Codigo del día
+* | fcebca0 agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tranqui
+* | 88d95bb agregue otra seccion de lo que aprendi al archivo md
+* | ceff351 cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+|/  
+| * 2fa4ec9 (origin/feature/eval2-jose-gil) Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+| * 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+|/  
+| * 12ea5e2 (origin/feature/eval2-alexis-pompa) Comandos clave
+| * 7323ef0 Lo que aprendí
+| * 1c6ee86 Datos generales
+|/  
+| * f616b94 (origin/feature/eval2-heidi-fabian) docs: agregar comandos clave
+| * b3c9fbf docs: agregar aprendizajes primera evaluacion
+| * 2e00381 docs: agregar datos generales evaluacion 2
+PS C:\Users\RS505035\OneDrive - Profuturo\CURSO DE EXCELNCIA\GITGUB\CoE---Evaluaci-n> git diff feature/eval2-rosa-sanchez origin/develop                   
+diff --git a/participantes/rosa_sanchez.md b/participantes/rosa_sanchez.md
+deleted file mode 100644
+index ccbe0eb..0000000
+--- a/participantes/rosa_sanchez.md
++++ /dev/null
+@@ -1,20 +0,0 @@
+-Rosa Isela Sanchez Buendia 
+-
+-## Datos generales
+-- Usuario de GitHub: RS505035
+-- Rama de trabajo: feature/eval2-rosa-sanchez
+-
+-## Lo que aprendí de la primera evaluación
+-<!-- Dos errores (tuyos o que viste en el grupo) y el comando que los habría evitado -->
+-que no estaba leyendo correctamente
+-que no entendia bien como espeficiar a donde queria apuntar mis cambios 
+-no enetnedia bien la estructura de commit 
+:
+diff --git a/participantes/rosa_sanchez.md b/participantes/rosa_sanchez.md
+deleted file mode 100644
+index ccbe0eb..0000000
+--- a/participantes/rosa_sanchez.md
++++ /dev/null
+@@ -1,20 +0,0 @@
+-Rosa Isela Sanchez Buendia 
+-
+-## Datos generales
+-- Usuario de GitHub: RS505035
+-- Rama de trabajo: feature/eval2-rosa-sanchez
+-
+-## Lo que aprendí de la primera evaluación
+-<!-- Dos errores (tuyos o que viste en el grupo) y el comando que los habría evitado -->
+-que no estaba leyendo correctamente
+-que no entendia bien como espeficiar a donde queria apuntar mis cambios 
+-no enetnedia bien la estructura de commit 
+-
+-## Mis comandos clave
+-| Comando | ¿Cuándo lo uso? |
+-|---|---|
+-    | git status | lo ocupo siempre para validar lo que tengo pendiente
+-    | git branch -vv | lo ocupo para saber que rama estoy siguiendo
+-    |git diff | para saber que tengo diferente de mi local vs github
+:
+diff --git a/participantes/rosa_sanchez.md b/participantes/rosa_sanchez.md
+deleted file mode 100644
+index ccbe0eb..0000000
+--- a/participantes/rosa_sanchez.md
++++ /dev/null
+@@ -1,20 +0,0 @@
+-Rosa Isela Sanchez Buendia 
+-
+-## Datos generales
+-- Usuario de GitHub: RS505035
+-- Rama de trabajo: feature/eval2-rosa-sanchez
+-
+-## Lo que aprendí de la primera evaluación
+-<!-- Dos errores (tuyos o que viste en el grupo) y el comando que los habría evitado -->
+-que no estaba leyendo correctamente
+-que no entendia bien como espeficiar a donde queria apuntar mis cambios 
+-no enetnedia bien la estructura de commit 
+-
+-## Mis comandos clave
+-| Comando | ¿Cuándo lo uso? |
+-|---|---|
+-    | git status | lo ocupo siempre para validar lo que tengo pendiente
+-    | git branch -vv | lo ocupo para saber que rama estoy siguiendo
+-    |git diff | para saber que tengo diferente de mi local vs github
+:

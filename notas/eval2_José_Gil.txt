@@ -1,0 +1,1919 @@
+Respaldo de comandos
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git remote -v
+origin  https://github.com/DH505368/CoE---Evaluaci-n.git (fetch)
+origin  https://github.com/DH505368/CoE---Evaluaci-n.git (push)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+* main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch --all
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git pull
+Already up to date.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch origin
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status}
+En línea: 1 Carácter: 11
++ git status}
++           ~
+Token '}' inesperado en la expresión o la instrucción.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordExc 
+   eption
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status 
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch develop
+branch 'develop' set up to track 'origin/develop'.
+Switched to a new branch 'develop'
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+* develop
+  feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch feature/eval2-jose-gil
+Switched to branch 'feature/eval2-jose-gil'
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> ni notas.txt
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:18 a. m.              0 notas.txt                                                             
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a 
+  develop
+* feature/eval2-jose-gil
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d remotes/origin/feature/jose-gil
+error: branch 'remotes/origin/feature/jose-gil' not found
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch remotes/origin/feature/jose-gil   
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch origin/feature/jose-gil        
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch origin/feature/jose-gil
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv  
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 7677971 Examen 2
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a
+  develop
+* feature/eval2-jose-gil
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d origin/feature/jose-gil
+error: branch 'origin/feature/jose-gil' not found.
+Did you forget --remote?
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d origin/feature/jose-gil --remote
+Deleted remote-tracking branch origin/feature/jose-gil (was ecb5446).
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+  develop
+* feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> mkdir participantes
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+d-----     23/12/2026  10:38 a. m.                participantes                                                         
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> ni jose_gil.md
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:38 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> cd .\participantes\
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> ni jose_gil.md
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:39 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> dir
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:39 a. m.              0 jose_gil.md
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git remote -v
+origin  https://github.com/DH505368/CoE---Evaluaci-n.git (fetch)
+origin  https://github.com/DH505368/CoE---Evaluaci-n.git (push)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+* main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch --all
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git pull
+Already up to date.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch origin
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status}
+En línea: 1 Carácter: 11
++ git status}
++           ~
+Token '}' inesperado en la expresión o la instrucción.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordExc 
+   eption
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status 
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch develop
+branch 'develop' set up to track 'origin/develop'.
+Switched to a new branch 'develop'
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+* develop
+  feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch feature/eval2-jose-gil
+Switched to branch 'feature/eval2-jose-gil'
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> ni notas.txt
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:18 a. m.              0 notas.txt                                                             
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a 
+  develop
+* feature/eval2-jose-gil
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d remotes/origin/feature/jose-gil
+error: branch 'remotes/origin/feature/jose-gil' not found
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch remotes/origin/feature/jose-gil   
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch origin/feature/jose-gil        
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch origin/feature/jose-gil
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv  
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 7677971 Examen 2
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a
+  develop
+* feature/eval2-jose-gil
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d origin/feature/jose-gil
+error: branch 'origin/feature/jose-gil' not found.
+Did you forget --remote?
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d origin/feature/jose-gil --remote
+Deleted remote-tracking branch origin/feature/jose-gil (was ecb5446).
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+  develop
+* feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> mkdir participantes
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+d-----     23/12/2026  10:38 a. m.                participantes                                                         
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> ni jose_gil.md
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:38 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> cd .\participantes\
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> ni jose_gil.md
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:39 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> dir
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:39 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes>  
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../notas.txt
+        ./
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> cd ..
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+        participantes/
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .\participantes\jose_gil.md 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                         
+On branch feature/eval2-jose-gil
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se crea participantes/jose-gil.md y se añade título y Datos Personales"
+[feature/eval2-jose-gil 2efc021] Se crea participantes/jose-gil.md y se añade título y Datos Personales
+ 1 file changed, 7 insertions(+)
+ create mode 100644 participantes/jose_gil.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push origin feature/eval2-jose-gil
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 492 bytes | 492.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'feature/eval2-jose-gil' on GitHub by visiting:
+remote:      https://github.com/DH505368/CoE---Evaluaci-n/pull/new/feature/eval2-jose-gil
+remote: 
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ * [new branch]      feature/eval2-jose-gil -> feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push -u origin feature/eval2-jose-gil
+branch 'feature/eval2-jose-gil' set up to track 'origin/feature/eval2-jose-gil'.
+Everything up-to-date
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv                           
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 2efc021 [origin/feature/eval2-jose-gil] Se crea participantes/jose-gil.md y se añade título y Datos Personales
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git 
+               
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n>     
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .\participantes\jose_gil.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                         
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md"
+[feature/eval2-jose-gil 2fa4ec9] Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+ 1 file changed, 4 insertions(+)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push 
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 680 bytes | 680.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   2efc021..2fa4ec9  feature/eval2-jose-gil -> feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> 
+
+Siguiente respaldo
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git remote -v
+origin  https://github.com/DH505368/CoE---Evaluaci-n.git (fetch)
+origin  https://github.com/DH505368/CoE---Evaluaci-n.git (push)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+* main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch --all
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git pull
+Already up to date.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch origin
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status}
+En línea: 1 Carácter: 11
++ git status}
++           ~
+Token '}' inesperado en la expresión o la instrucción.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordExc 
+   eption
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status 
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch develop
+branch 'develop' set up to track 'origin/develop'.
+Switched to a new branch 'develop'
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+* develop
+  feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch feature/eval2-jose-gil
+Switched to branch 'feature/eval2-jose-gil'
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> ni notas.txt
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:18 a. m.              0 notas.txt                                                             
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a 
+  develop
+* feature/eval2-jose-gil
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d remotes/origin/feature/jose-gil
+error: branch 'remotes/origin/feature/jose-gil' not found
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch remotes/origin/feature/jose-gil   
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch origin/feature/jose-gil        
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch origin/feature/jose-gil
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv  
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 7677971 Examen 2
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a
+  develop
+* feature/eval2-jose-gil
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d origin/feature/jose-gil
+error: branch 'origin/feature/jose-gil' not found.
+Did you forget --remote?
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d origin/feature/jose-gil --remote
+Deleted remote-tracking branch origin/feature/jose-gil (was ecb5446).
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+  develop
+* feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> mkdir participantes
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+d-----     23/12/2026  10:38 a. m.                participantes                                                         
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> ni jose_gil.md
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:38 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> cd .\participantes\
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> ni jose_gil.md
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:39 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> dir
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:39 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes>  
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../notas.txt
+        ./
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> cd ..
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+        participantes/
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .\participantes\jose_gil.md 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                         
+On branch feature/eval2-jose-gil
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se crea participantes/jose-gil.md y se añade título y Datos Personales"
+[feature/eval2-jose-gil 2efc021] Se crea participantes/jose-gil.md y se añade título y Datos Personales
+ 1 file changed, 7 insertions(+)
+ create mode 100644 participantes/jose_gil.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push origin feature/eval2-jose-gil
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 492 bytes | 492.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'feature/eval2-jose-gil' on GitHub by visiting:
+remote:      https://github.com/DH505368/CoE---Evaluaci-n/pull/new/feature/eval2-jose-gil
+remote: 
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ * [new branch]      feature/eval2-jose-gil -> feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push -u origin feature/eval2-jose-gil
+branch 'feature/eval2-jose-gil' set up to track 'origin/feature/eval2-jose-gil'.
+Everything up-to-date
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv                           
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 2efc021 [origin/feature/eval2-jose-gil] Se crea participantes/jose-gil.md y se añade título y Datos Personales
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git 
+               
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n>     
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .\participantes\jose_gil.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                         
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md"
+[feature/eval2-jose-gil 2fa4ec9] Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+ 1 file changed, 4 insertions(+)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push 
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 680 bytes | 680.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   2efc021..2fa4ec9  feature/eval2-jose-gil -> feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   notas.txt
+        modified:   participantes/jose_gil.md
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git restore --staged .\notas.txt
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                      
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se agrega 'Mis comandos clave' a jose_gil.md"     
+[feature/eval2-jose-gil b51e3b0] Se agrega 'Mis comandos clave' a jose_gil.md
+ 1 file changed, 9 insertions(+)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 606 bytes | 606.00 KiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   2fa4ec9..b51e3b0  feature/eval2-jose-gil -> feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch origin
+remote: Enumerating objects: 52, done.
+remote: Counting objects: 100% (52/52), done.
+remote: Compressing objects: 100% (34/34), done.
+remote: Total 51 (delta 19), reused 36 (delta 4), pack-reused 0 (from 0)
+Unpacking objects: 100% (51/51), 5.57 KiB | 33.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   7677971..6f97088  develop          -> origin/develop
+ * [new branch]      feature/eval2-alexis-pompa -> origin/feature/eval2-alexis-pompa
+ * [new branch]      feature/eval2-braulio-nava -> origin/feature/eval2-braulio-nava
+ * [new branch]      feature/eval2-heidi-fabian -> origin/feature/eval2-heidi-fabian
+ * [new branch]      feature/eval2-rosa-sanchez -> origin/feature/eval2-rosa-sanchez
+ * [new branch]      feature/jose-gil -> origin/feature/jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/eval2-alexis-pompa
+  origin/feature/eval2-braulio-nava
+  origin/feature/eval2-heidi-fabian
+  origin/feature/eval2-jose-gil
+  origin/feature/eval2-rosa-sanchez
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+  origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git log --graph --oneline
+* b51e3b0 (HEAD -> feature/eval2-jose-gil, origin/feature/eval2-jose-gil) Se agrega 'Mis comandos clave' a jose_gil.md
+* 2fa4ec9 Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+* 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+* 7677971 (develop) Examen 2
+*   fbe4978 (origin/develop-old) Merge pull request #12 from DH505368/feature/AUPT
+|\  
+| * 0a517e3 Golas
+| * a0c0c68 Learning
+| * 787f9f3 x-perince
+| * 8f9c3df Práctica
+| * ec2f680 Práctica
+* |   ab1bfc1 Merge pull request #13 from DH505368/feature/rosa-sanchez-4
+|\ \  
+| * | 0e3f97f (origin/feature/rosa-sanchez-4) agregue tonteria y mendia
+| * |   5248881 Merge remote-tracking branch 'origin/develop' into feature/rosa-sanchez-4
+| |\ \  
+| |/ /  
+|/| |   
+* | | 46e0dbd cambio prueba en rosa_sanchez.md
+| |/  
+|/|   
+| * 46c20c5 agregue espacio
+| * eda684b agrege aprendizaje
+| * f3c7f3b se agregaron las herramientas que utilizo
+| * 9ca4493 se agregaron las experiencias actualizadas
+| * c0f41a9 se agrego datos generales completos
+|/  
+* 64c130b Ejercicios Extras
+*   20a60e2 Merge pull request #9 from DH505368/feature/heidi-fabian
+|\  
+| *   f64b36f (origin/feature/heidi-fabian) Merge remote-tracking branch 'origin/develop' into feature/heidi-fabian
+| |\  
+| * | bb6961c Cambio
+| * | 1cda23e agregué objetivos
+| * | cc1ef9b agregué aprendizajes del curso
+| * | d6a3b64 se agregó herramientas
+| * | 8eb140c se agregó experiencia
+| * | 2c1d835 feat: agrega perfil con datos generales
+* | |   16fc810 Merge pull request #8 from DH505368/feature/rosa-sanchez
+|\ \ \  
+| * | | ae8307e (origin/feature/rosa-sanchez) Cambio
+| * | | 09aa6dc fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| * | | a8c777d fese_2_agregue_objetivos
+| * | | bdd35d9 fese_2_agregue_aprendizaje
+| * | | 04700d2 fese_2_agregue herramiento que utilizo
+| * | | 6777ae9 fese_2_agreguenota experiencia
+| |/ /  
+* | |   c95a063 Merge pull request #5 from DH505368/feature/jose-gil
+|\ \ \  
+| * | | ecb5446 (origin/feature/jose-gil) Cambio
+| * | | a3be436 Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * | | 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * | | 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * | | b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * | | 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+| |/ /  
+* | |   66dca52 Merge pull request #4 from DH505368/feature/braulio-nava
+|\ \ \  
+| |_|/  
+|/| |   
+| * | 0bf3ef3 (origin/feature/braulio-nava) Fase 3
+| * | 0f2d58b Cambio
+| * | b8d09ae Objetivos con Github
+| * | 3222955 aprendizajes del curso
+| * | 35d8a3f Herramientas que utilizo
+| * | 9c67fa3 experiencia
+| * | a3590ff Delete participantes/borrador.txt
+| * | 497b4da Title & General Data
+| |/  
+* | b479ce2 Codigo
+* | 0323c5f Objetivos
+* | d6453d2 Aprendizajes
+* | ca950b0 Herramienta
+* | 955b049 Experiencia
+* | c8ffe8d Datos generales
+|/  
+* 615b5ba Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git log --all --graph --oneline --decorate
+* b51e3b0 (HEAD -> feature/eval2-jose-gil, origin/feature/eval2-jose-gil) Se agrega 'Mis comandos clave' a jose_gil.md
+* 2fa4ec9 Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+* 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+| * fcebca0 (origin/feature/eval2-rosa-sanchez) agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tranqui
+| * 88d95bb agregue otra seccion de lo que aprendi al archivo md
+| * ceff351 cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+|/  
+| * 6f97088 (origin/develop) Codigo del día
+|/  
+| * 12ea5e2 (origin/feature/eval2-alexis-pompa) Comandos clave
+| * 7323ef0 Lo que aprendí
+| * 1c6ee86 Datos generales
+|/  
+| * f616b94 (origin/feature/eval2-heidi-fabian) docs: agregar comandos clave
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git log HEAD..origin/develop          
+commit 6f97088b8fbd4cd48c96747ce64be9ccc89114d4 (origin/develop)
+Author: HERNANDEZ PEREZ DIEGO FRANCISCO <RRG-63883@profuturo-gnp.net>
+Date:   Wed Dec 23 10:56:44 2026 -0600
+
+    Codigo del día
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch              
+  develop
+* feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git merge origin/develop    
+Merge made by the 'ort' strategy.
+ CODIGO_DEL_DIA.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+ create mode 100644 CODIGO_DEL_DIA.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is ahead of 'origin/feature/eval2-jose-gil' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .\participantes\jose_gil.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                         
+On branch feature/eval2-jose-gil
+Your branch is ahead of 'origin/feature/eval2-jose-gil' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se añade 'Código del día' en jose_gil.md"
+
+[feature/eval2-jose-gil 0c4e565] Se añade 'Código del día' en jose_gil.md
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (6/6), 757 bytes | 757.00 KiB/s, done.
+Total 6 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 2 local objects.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   b51e3b0..0c4e565  feature/eval2-jose-gil -> feature/eval2-jose-gil
+
+Siguiente respaldo
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git remote -v
+origin  https://github.com/DH505368/CoE---Evaluaci-n.git (fetch)
+origin  https://github.com/DH505368/CoE---Evaluaci-n.git (push)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+* main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch --all
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git pull
+Already up to date.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch origin
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status}
+En línea: 1 Carácter: 11
++ git status}
++           ~
+Token '}' inesperado en la expresión o la instrucción.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordExc 
+   eption
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status 
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch develop
+branch 'develop' set up to track 'origin/develop'.
+Switched to a new branch 'develop'
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+* develop
+  feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch feature/eval2-jose-gil
+Switched to branch 'feature/eval2-jose-gil'
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+nothing to commit, working tree clean
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> ni notas.txt
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:18 a. m.              0 notas.txt                                                             
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a 
+  develop
+* feature/eval2-jose-gil
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d remotes/origin/feature/jose-gil
+error: branch 'remotes/origin/feature/jose-gil' not found
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch remotes/origin/feature/jose-gil   
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch origin/feature/jose-gil        
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git switch origin/feature/jose-gil
+fatal: a branch is expected, got remote branch 'origin/feature/jose-gil'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv  
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 7677971 Examen 2
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a
+  develop
+* feature/eval2-jose-gil
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d origin/feature/jose-gil
+error: branch 'origin/feature/jose-gil' not found.
+Did you forget --remote?
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -d origin/feature/jose-gil --remote
+Deleted remote-tracking branch origin/feature/jose-gil (was ecb5446).
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch
+  develop
+* feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> mkdir participantes
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+d-----     23/12/2026  10:38 a. m.                participantes                                                         
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> ni jose_gil.md
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:38 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> cd .\participantes\
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> ni jose_gil.md
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:39 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> dir
+
+
+    Directorio: C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+-a----     23/12/2026  10:39 a. m.              0 jose_gil.md                                                           
+
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes>  
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../notas.txt
+        ./
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n\participantes> cd ..
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+        participantes/
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .\participantes\jose_gil.md 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                         
+On branch feature/eval2-jose-gil
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se crea participantes/jose-gil.md y se añade título y Datos Personales"
+[feature/eval2-jose-gil 2efc021] Se crea participantes/jose-gil.md y se añade título y Datos Personales
+ 1 file changed, 7 insertions(+)
+ create mode 100644 participantes/jose_gil.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push origin feature/eval2-jose-gil
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 492 bytes | 492.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'feature/eval2-jose-gil' on GitHub by visiting:
+remote:      https://github.com/DH505368/CoE---Evaluaci-n/pull/new/feature/eval2-jose-gil
+remote: 
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ * [new branch]      feature/eval2-jose-gil -> feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push -u origin feature/eval2-jose-gil
+branch 'feature/eval2-jose-gil' set up to track 'origin/feature/eval2-jose-gil'.
+Everything up-to-date
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -vv                           
+  develop                7677971 [origin/develop] Examen 2
+* feature/eval2-jose-gil 2efc021 [origin/feature/eval2-jose-gil] Se crea participantes/jose-gil.md y se añade título y Datos Personales
+  main                   64146ed [origin/main] Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git 
+               
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n>     
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .\participantes\jose_gil.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                         
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md"
+[feature/eval2-jose-gil 2fa4ec9] Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+ 1 file changed, 4 insertions(+)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push 
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 680 bytes | 680.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   2efc021..2fa4ec9  feature/eval2-jose-gil -> feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   notas.txt
+        modified:   participantes/jose_gil.md
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git restore --staged .\notas.txt
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                      
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se agrega 'Mis comandos clave' a jose_gil.md"     
+[feature/eval2-jose-gil b51e3b0] Se agrega 'Mis comandos clave' a jose_gil.md
+ 1 file changed, 9 insertions(+)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 606 bytes | 606.00 KiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   2fa4ec9..b51e3b0  feature/eval2-jose-gil -> feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch origin
+remote: Enumerating objects: 52, done.
+remote: Counting objects: 100% (52/52), done.
+remote: Compressing objects: 100% (34/34), done.
+remote: Total 51 (delta 19), reused 36 (delta 4), pack-reused 0 (from 0)
+Unpacking objects: 100% (51/51), 5.57 KiB | 33.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   7677971..6f97088  develop          -> origin/develop
+ * [new branch]      feature/eval2-alexis-pompa -> origin/feature/eval2-alexis-pompa
+ * [new branch]      feature/eval2-braulio-nava -> origin/feature/eval2-braulio-nava
+ * [new branch]      feature/eval2-heidi-fabian -> origin/feature/eval2-heidi-fabian
+ * [new branch]      feature/eval2-rosa-sanchez -> origin/feature/eval2-rosa-sanchez
+ * [new branch]      feature/jose-gil -> origin/feature/jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/eval2-alexis-pompa
+  origin/feature/eval2-braulio-nava
+  origin/feature/eval2-heidi-fabian
+  origin/feature/eval2-jose-gil
+  origin/feature/eval2-rosa-sanchez
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+  origin/revert-2-feature/alexis-pompa
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git log --graph --oneline
+* b51e3b0 (HEAD -> feature/eval2-jose-gil, origin/feature/eval2-jose-gil) Se agrega 'Mis comandos clave' a jose_gil.md
+* 2fa4ec9 Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+* 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+* 7677971 (develop) Examen 2
+*   fbe4978 (origin/develop-old) Merge pull request #12 from DH505368/feature/AUPT
+|\  
+| * 0a517e3 Golas
+| * a0c0c68 Learning
+| * 787f9f3 x-perince
+| * 8f9c3df Práctica
+| * ec2f680 Práctica
+* |   ab1bfc1 Merge pull request #13 from DH505368/feature/rosa-sanchez-4
+|\ \  
+| * | 0e3f97f (origin/feature/rosa-sanchez-4) agregue tonteria y mendia
+| * |   5248881 Merge remote-tracking branch 'origin/develop' into feature/rosa-sanchez-4
+| |\ \  
+| |/ /  
+|/| |   
+* | | 46e0dbd cambio prueba en rosa_sanchez.md
+| |/  
+|/|   
+| * 46c20c5 agregue espacio
+| * eda684b agrege aprendizaje
+| * f3c7f3b se agregaron las herramientas que utilizo
+| * 9ca4493 se agregaron las experiencias actualizadas
+| * c0f41a9 se agrego datos generales completos
+|/  
+* 64c130b Ejercicios Extras
+*   20a60e2 Merge pull request #9 from DH505368/feature/heidi-fabian
+|\  
+| *   f64b36f (origin/feature/heidi-fabian) Merge remote-tracking branch 'origin/develop' into feature/heidi-fabian
+| |\  
+| * | bb6961c Cambio
+| * | 1cda23e agregué objetivos
+| * | cc1ef9b agregué aprendizajes del curso
+| * | d6a3b64 se agregó herramientas
+| * | 8eb140c se agregó experiencia
+| * | 2c1d835 feat: agrega perfil con datos generales
+* | |   16fc810 Merge pull request #8 from DH505368/feature/rosa-sanchez
+|\ \ \  
+| * | | ae8307e (origin/feature/rosa-sanchez) Cambio
+| * | | 09aa6dc fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| * | | a8c777d fese_2_agregue_objetivos
+| * | | bdd35d9 fese_2_agregue_aprendizaje
+| * | | 04700d2 fese_2_agregue herramiento que utilizo
+| * | | 6777ae9 fese_2_agreguenota experiencia
+| |/ /  
+* | |   c95a063 Merge pull request #5 from DH505368/feature/jose-gil
+|\ \ \  
+| * | | ecb5446 (origin/feature/jose-gil) Cambio
+| * | | a3be436 Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| * | | 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| * | | 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| * | | b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| * | | 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+| |/ /  
+* | |   66dca52 Merge pull request #4 from DH505368/feature/braulio-nava
+|\ \ \  
+| |_|/  
+|/| |   
+| * | 0bf3ef3 (origin/feature/braulio-nava) Fase 3
+| * | 0f2d58b Cambio
+| * | b8d09ae Objetivos con Github
+| * | 3222955 aprendizajes del curso
+| * | 35d8a3f Herramientas que utilizo
+| * | 9c67fa3 experiencia
+| * | a3590ff Delete participantes/borrador.txt
+| * | 497b4da Title & General Data
+| |/  
+* | b479ce2 Codigo
+* | 0323c5f Objetivos
+* | d6453d2 Aprendizajes
+* | ca950b0 Herramienta
+* | 955b049 Experiencia
+* | c8ffe8d Datos generales
+|/  
+* 615b5ba Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> 
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git log --all --graph --oneline --decorate
+* b51e3b0 (HEAD -> feature/eval2-jose-gil, origin/feature/eval2-jose-gil) Se agrega 'Mis comandos clave' a jose_gil.md
+* 2fa4ec9 Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+* 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+| * fcebca0 (origin/feature/eval2-rosa-sanchez) agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tranqui
+| * 88d95bb agregue otra seccion de lo que aprendi al archivo md
+| * ceff351 cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+|/  
+| * 6f97088 (origin/develop) Codigo del día
+|/  
+| * 12ea5e2 (origin/feature/eval2-alexis-pompa) Comandos clave
+| * 7323ef0 Lo que aprendí
+| * 1c6ee86 Datos generales
+|/  
+| * f616b94 (origin/feature/eval2-heidi-fabian) docs: agregar comandos clave
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git log HEAD..origin/develop          
+commit 6f97088b8fbd4cd48c96747ce64be9ccc89114d4 (origin/develop)
+Author: HERNANDEZ PEREZ DIEGO FRANCISCO <RRG-63883@profuturo-gnp.net>
+Date:   Wed Dec 23 10:56:44 2026 -0600
+
+    Codigo del día
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch              
+  develop
+* feature/eval2-jose-gil
+  main
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git merge origin/develop    
+Merge made by the 'ort' strategy.
+ CODIGO_DEL_DIA.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+ create mode 100644 CODIGO_DEL_DIA.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is ahead of 'origin/feature/eval2-jose-gil' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git add .\participantes\jose_gil.md
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status                         
+On branch feature/eval2-jose-gil
+Your branch is ahead of 'origin/feature/eval2-jose-gil' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/jose_gil.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git commit -m "Se añade 'Código del día' en jose_gil.md"
+
+[feature/eval2-jose-gil 0c4e565] Se añade 'Código del día' en jose_gil.md
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git push
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (6/6), 757 bytes | 757.00 KiB/s, done.
+Total 6 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 2 local objects.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   b51e3b0..0c4e565  feature/eval2-jose-gil -> feature/eval2-jose-gil
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git fetch origin
+remote: Enumerating objects: 32, done.
+remote: Counting objects: 100% (32/32), done.
+remote: Compressing objects: 100% (8/8), done.
+remote: Total 20 (delta 10), reused 19 (delta 9), pack-reused 0 (from 0)
+Unpacking objects: 100% (20/20), 2.38 KiB | 47.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   12ea5e2..6ce3964  feature/eval2-alexis-pompa -> origin/feature/eval2-alexis-pompa
+   f8cbbb9..b982e1b  feature/eval2-braulio-nava -> origin/feature/eval2-braulio-nava
+   f616b94..6d23897  feature/eval2-heidi-fabian -> origin/feature/eval2-heidi-fabian
+   fcebca0..72f4afb  feature/eval2-rosa-sanchez -> origin/feature/eval2-rosa-sanchez
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git log HEAD..origin/develop          
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git status
+On branch feature/eval2-jose-gil
+Your branch is up to date with 'origin/feature/eval2-jose-gil'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git log --oneline --graph --all
+* 0c4e565 (HEAD -> feature/eval2-jose-gil, origin/feature/eval2-jose-gil) Se añade 'Código del día' en jose_gil.md
+*   9b8caf4 Merge de código del día remote-tracking branch 'origin/develop' into feature/eval2-jose-gil
+|\  
+* | b51e3b0 Se agrega 'Mis comandos clave' a jose_gil.md
+* | 2fa4ec9 Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+* | 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+| | * 6d23897 (origin/feature/eval2-heidi-fabian) docs: agregar codigo del dia
+| | *   b0de740 Merge remote-tracking branch 'origin/develop' into feature/eval2-heidi-fabian :wq# the commit.
+| | |\  
+| | |/  
+| |/|   
+| | * f616b94 docs: agregar comandos clave
+| | * b3c9fbf docs: agregar aprendizajes primera evaluacion
+| | * 2e00381 docs: agregar datos generales evaluacion 2
+| |/  
+|/|   
+| | * b982e1b (origin/feature/eval2-braulio-nava) codigo del día, se me había olvidado, jaja
+| | *   2252841 Merge remote-tracking branch 'origin/develop' into feature/eval2-braulio-nava Trayendo el código del día 
+a mi rama
+| | |\  
+| | |/  
+| |/|   
+| | * f8cbbb9 Mis comandos clave
+| | * 8a7a197 Lo que aprendí en la escuela de botes es...
+| | * 7df228a Datos Generales
+| |/  
+|/|   
+| | *   72f4afb (origin/feature/eval2-rosa-sanchez) Merge remote-tracking branch 'origin/develop' into feature/eval2-rosa
+-sanchez
+| | |\  
+| | |/  
+| |/|   
+| | * fcebca0 agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tr
+anqui
+| | * 88d95bb agregue otra seccion de lo que aprendi al archivo md
+| | * ceff351 cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+| |/  
+|/|   
+| | * 6ce3964 (origin/feature/eval2-alexis-pompa) Codigo del dia
+| | *   b961f85 Merge remote-tracking branch 'origin/develop' into feature/eval2-alexis-pompa
+| | |\  
+| | |/  
+| |/|   
+| * | 6f97088 (origin/develop) Codigo del día
+|/ /  
+| * 12ea5e2 Comandos clave
+| * 7323ef0 Lo que aprendí
+| * 1c6ee86 Datos generales
+|/  
+| * 3295b8e (origin/feature-develop2) Evaluacion 2 de GitHub
+|/  
+* 7677971 (develop) Examen 2
+| * 69acde4 (origin/feature-evaluation) KPIs
+| | * 3237691 (origin/feature/heidi-fabian-prueba) docs: agregar objetivos con Git y GitHub
+| | * 131709f docs: agregar aprendizajes del curso
+| | * 700659e docs: agregar herramientas
+| | * 3e807ae docs: agregar experiencia
+| | * f90380d docs: agregar datos generales
+| |/  
+|/|   
+* |   fbe4978 (origin/develop-old) Merge pull request #12 from DH505368/feature/AUPT
+|\ \  
+| * | 0a517e3 Golas
+| * | a0c0c68 Learning
+| * | 787f9f3 x-perince
+| * | 8f9c3df Práctica
+| * | ec2f680 Práctica
+* | |   ab1bfc1 Merge pull request #13 from DH505368/feature/rosa-sanchez-4
+|\ \ \  
+| * | | 0e3f97f (origin/feature/rosa-sanchez-4) agregue tonteria y mendia
+| * | |   5248881 Merge remote-tracking branch 'origin/develop' into feature/rosa-sanchez-4
+| |\ \ \  
+| |/ / /  
+|/| | |   
+| * | | 46c20c5 agregue espacio
+| * | | eda684b agrege aprendizaje
+| * | | f3c7f3b se agregaron las herramientas que utilizo
+| * | | 9ca4493 se agregaron las experiencias actualizadas
+| * | | c0f41a9 se agrego datos generales completos
+| |/ /  
+| | | *   64146ed (origin/main, origin/HEAD, main) Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+| | | |\  
+| | | | * 8c03353 (origin/feature/braulio-nava-prueba) jaja
+| | | | * 4f0c324 Update objectives section in braulio-nava-test.md
+| | | | *   fc50fdd Merge remote-tracking branch 'origin/develop' into feature/braulio-nava-prueba
+| | | | |\  
+| |_|_|_|/  
+|/| | | |   
+* | | | | 46e0dbd cambio prueba en rosa_sanchez.md
+|/ / / /  
+| | | * 3e0e6fd Objetivos
+| | | * 93aa97b Aprendizajes del curso
+| | | * ddf5ca8 Herramientas que utilizo
+| | | * d50902d Experiencia añadida
+| | | * 3021bfc Datos Generales agregados
+| |_|/  
+|/| |   
+| | | * 0047058 (origin/feature/uriel-tejeda) Goals
+| | | *   83c74ad Resolucion de conflictos
+| | | |\  
+| |_|_|/  
+|/| | |   
+* | | | 64c130b Ejercicios Extras
+|/ / /  
+* | |   20a60e2 Merge pull request #9 from DH505368/feature/heidi-fabian
+|\ \ \  
+| * \ \   f64b36f (origin/feature/heidi-fabian) Merge remote-tracking branch 'origin/develop' into feature/heidi-fabian
+| |\ \ \  
+| * | | | bb6961c Cambio
+| * | | | 1cda23e agregué objetivos
+| * | | | cc1ef9b agregué aprendizajes del curso
+| * | | | d6a3b64 se agregó herramientas
+| * | | | 8eb140c se agregó experiencia
+| * | | | 2c1d835 feat: agrega perfil con datos generales
+* | | | |   16fc810 Merge pull request #8 from DH505368/feature/rosa-sanchez
+|\ \ \ \ \  
+| * | | | | ae8307e (origin/feature/rosa-sanchez) Cambio
+| * | | | | 09aa6dc fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| * | | | | a8c777d fese_2_agregue_objetivos
+| * | | | | bdd35d9 fese_2_agregue_aprendizaje
+| * | | | | 04700d2 fese_2_agregue herramiento que utilizo
+| * | | | | 6777ae9 fese_2_agreguenota experiencia
+| |/ / / /  
+* | | | |   c95a063 Merge pull request #5 from DH505368/feature/jose-gil
+|\ \ \ \ \  
+* \ \ \ \ \   66dca52 Merge pull request #4 from DH505368/feature/braulio-nava
+|\ \ \ \ \ \  
+| |_|_|/ / /  
+|/| | | | |   
+| * | | | | 0bf3ef3 (origin/feature/braulio-nava) Fase 3
+| * | | | | 0f2d58b Cambio
+| * | | | | b8d09ae Objetivos con Github
+| * | | | | 3222955 aprendizajes del curso
+| * | | | | 35d8a3f Herramientas que utilizo
+| * | | | | 9c67fa3 experiencia
+* | | | | | b479ce2 Codigo
+| | | | | * 7552ff3 LEARNING
+| | | | | * dc81465 Toolsss
+| | | | | * 4db311f Tools
+| | | | | * f26d42a Experiencia
+| | | | | * bd948d9 Datos
+| | | | |/  
+| | | | *   ccac807 Merge pull request #7 from DH505368/feature/jose-gil
+| | | | |\  
+| | | |_|/  
+| | |/| |   
+| | * | | ecb5446 (origin/feature/jose-gil) Cambio
+| | * | | a3be436 Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| | * | | 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| | * | | 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| | * | | b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| | * | | 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+| | |/ /  
+| | | *   52d3d4c Merge pull request #3 from DH505368/revert-2-feature/alexis-pompa
+| | | |\  
+| | | | * cda0be6 (origin/revert-2-feature/alexis-pompa) Revert "Feature/alexis pompa"
+| | | |/  
+| | | *   966474e Merge pull request #2 from DH505368/feature/alexis-pompa
+| | | |\  
+| | | | * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| | | | * 8d48688 Cambio
+| | | | * 4975ada Cambio
+| |_|_|/  
+|/| | |   
+* | | | 0323c5f Objetivos
+* | | | d6453d2 Aprendizajes
+* | | | ca950b0 Herramienta
+* | | | 955b049 Experiencia
+* | | | c8ffe8d Datos generales
+| |/ /  
+|/| |   
+| | * f42f663 Delete participantes/braulio_nava.md
+| | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| |/| 
+|/|/  
+| * a3590ff Delete participantes/borrador.txt
+| * 497b4da Title & General Data
+|/  
+* 615b5ba Repositorio de Evaluacion 2da Quincena
+PS C:\Users\JG505163\Downloads\examen_2_github\CoE---Evaluaci-n> git branch -a
+  develop
+* feature/eval2-jose-gil
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/braulio-nava
+  remotes/origin/feature/braulio-nava-prueba
+  remotes/origin/feature/eval2-alexis-pompa
+  remotes/origin/feature/eval2-braulio-nava
+  remotes/origin/feature/eval2-heidi-fabian
+  remotes/origin/feature/eval2-jose-gil
+  remotes/origin/feature/eval2-rosa-sanchez
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa

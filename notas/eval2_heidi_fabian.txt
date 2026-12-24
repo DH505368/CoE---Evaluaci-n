@@ -1,0 +1,493 @@
+TERMINAL EVALUACIÓN 2 DE GIT HUB 
+
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/heidi-fabian-prueba
+Your branch is up to date with 'origin/feature/heidi-fabian-prueba'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\evaluacion\CoE---Evaluaci-n> git fetch --all
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Compressing objects: 100% (1/1), done.
+remote: Total 3 (delta 2), reused 3 (delta 2), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 926 bytes | 21.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   fbe4978..7677971  develop          -> origin/develop
+ * [new branch]      develop-old      -> origin/develop-old
+   7677971..3295b8e  feature-develo                                                   
+PS C:\evaluacion\CoE---Evaluaci-n> git checkout -b feature/eval2-heidi-fabian origin/develop
+branch 'feature/eval2-heidi-fabian' set up to track 'origin/develop'.
+Switched to a new branch 'feature/eval2-heidi-fabian'
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is up to date with 'origin/develop'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\evaluacion\CoE---Evaluaci-n> git branch -vv
+* feature/eval2-heidi-fabian  7677971 [origin/develop] Examen 2
+  feature/heidi-fabian        f64b36f [origin/develop: behind 41] Merge remote-tracking branch 'origin/develop' into feature/heidi-fabian
+  feature/heidi-fabian-prueba 3237691 [origin/feature/heidi-fabian-prueba] docs: agregar objetivos con Git y GitHub
+  main                        615b5ba [origin/main: behind 57] Repositorio de Evaluacion 2da Quincena
+PS C:\evaluacion\CoE---Evaluaci-n> git remote
+origin
+PS C:\evaluacion\CoE---Evaluaci-n> git log
+commit 76779715ecaf62320dcd46b7138fa774fc812ba1 (HEAD -> feature/eval2-heidi-fabian, origin/develop)
+Author: HERNANDEZ PEREZ DIEGO FRANCISCO <RRG-63883@profuturo-gnp.net>
+Date:   Tue Dec 22 13:36:22 2026 -0600
+
+    Examen 2
+
+commit fbe4978eef45249f58ebeb08c690bb6b54232da3 (origin/develop-old)
+Merge: ab1bfc1 0a517e3
+Author: Rosa Isela Sánchez Buendia <rosa.sanchez@profuturo.com.mx>
+Date:   Thu Dec 17 11:12:04 2026 -0600
+
+:
+commit 76779715ecaf62320dcd46b7138fa774fc812ba1 (HEAD -> feature/eval2-heidi-fabian, origin/develop)
+Author: HERNANDEZ PEREZ DIEGO FRANCISCO <RRG-63883@profuturo-gnp.net>
+Date:   Tue Dec 22 13:36:22 2026 -0600
+
+    Examen 2
+
+commit fbe4978eef45249f58ebeb08c690bb6b54232da3 (origin/develop-old)
+Merge: ab1bfc1 0a517e3
+Author: Rosa Isela Sánchez Buendia <rosa.sanchez@profuturo.com.mx>
+Date:   Thu Dec 17 11:12:04 2026 -0600
+
+    Merge pull request #12 from DH505368/feature/AUPT
+    
+    Feature/aupt prueba4
+
+commit ab1bfc109345bf8c95c9e8bff622fdc996828f26
+Merge: 46e0dbd 0e3f97f
+Author: Diego Francisco Hernández Pérez <diego.hernandez1@profuturo.com.mx>
+Date:   Thu Dec 17 11:10:04 2026 -0600
+:
+commit 76779715ecaf62320dcd46b7138fa774fc812ba1 (HEAD -> feature/eval2-heidi-fabian, origin/develop)
+Author: HERNANDEZ PEREZ DIEGO FRANCISCO <RRG-63883@profuturo-gnp.net>
+Date:   Tue Dec 22 13:36:22 2026 -0600
+
+    Examen 2
+
+commit fbe4978eef45249f58ebeb08c690bb6b54232da3 (origin/develop-old)
+Merge: ab1bfc1 0a517e3
+Author: Rosa Isela Sánchez Buendia <rosa.sanchez@profuturo.com.mx>
+Date:   Thu Dec 17 11:12:04 2026 -0600
+
+    Merge pull request #12 from DH505368/feature/AUPT
+    
+    Feature/aupt prueba4
+
+commit ab1bfc109345bf8c95c9e8bff622fdc996828f26
+Merge: 46e0dbd 0e3f97f
+Author: Diego Francisco Hernández Pérez <diego.hernandez1@profuturo.com.mx>
+Date:   Thu Dec 17 11:10:04 2026 -0600
+
+:
+commit 76779715ecaf62320dcd46b7138fa774fc812ba1 (HEAD -> feature/eval2-heidi-fabian, origin/develop)
+Author: HERNANDEZ PEREZ DIEGO FRANCISCO <RRG-63883@profuturo-gnp.net>
+Date:   Tue Dec 22 13:36:22 2026 -0600
+
+    Examen 2
+
+commit fbe4978eef45249f58ebeb08c690bb6b54232da3 (origin/develop-old)
+Merge: ab1bfc1 0a517e3
+Author: Rosa Isela Sánchez Buendia <rosa.sanchez@profuturo.com.mx>
+Date:   Thu Dec 17 11:12:04 2026 -0600
+
+    Merge pull request #12 from DH505368/feature/AUPT
+    
+    Feature/aupt prueba4
+
+commit ab1bfc109345bf8c95c9e8bff622fdc996828f26
+Merge: 46e0dbd 0e3f97f
+Author: Diego Francisco Hernández Pérez <diego.hernandez1@profuturo.com.mx>
+Date:   Thu Dec 17 11:10:04 2026 -0600
+
+    Merge pull request #13 from DH505368/feature/rosa-sanchez-4
+    
+    agregue esta rama Feature/rosa sanchez 4
+PS C:\evaluacion\CoE---Evaluaci-n> git branch -vv
+>> 
+* feature/eval2-heidi-fabian  7677971 [origin/develop] Examen 2
+  feature/heidi-fabian        f64b36f [origin/develop: behind 41] Merge remote-tracking branch 'origin/develop' into feature/heidi-fabian
+  feature/heidi-fabian-prueba 3237691 [origin/feature/heidi-fabian-prueba] docs: agregar objetivos con Git y GitHub
+  main                        615b5ba [origin/main: behind 57] Repositorio de Evaluacion 2da Quincena
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is up to date with 'origin/develop'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\evaluacion\CoE---Evaluaci-n> git branch -d feature/heidi-fabian
+Deleted branch feature/heidi-fabian (was f64b36f).
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is up to date with 'origin/develop'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+        participantes/
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\evaluacion\CoE---Evaluaci-n> git add participantes/heidi_fabian.md
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is up to date with 'origin/develop'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   participantes/heidi_fabian.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+
+PS C:\evaluacion\CoE---Evaluaci-n> git commit -m "docs: agregar datos generales evaluacion 2"
+[feature/eval2-heidi-fabian 2e00381] docs: agregar datos generales evaluacion 2
+ 1 file changed, 6 insertions(+)
+ create mode 100644 participantes/heidi_fabian.md
+PS C:\evaluacion\CoE---Evaluaci-n> git push origin feature/eval2-heidi-fabian
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 490 bytes | 490.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'feature/eval2-heidi-fabian' on GitHub by visiting:
+remote:      https://github.com/DH505368/CoE---Evaluaci-n/pull/new/feature/eval2-heidi-fabian
+remote: 
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ * [new branch]      feature/eval2-heidi-fabian -> feature/eval2-heidi-fabian
+PS C:\evaluacion\CoE---Evaluaci-n> git branch -vv
+* feature/eval2-heidi-fabian  2e00381 [origin/develop: ahead 1] docs: agregar datos generales evaluacion 2
+  feature/heidi-fabian-prueba 3237691 [origin/feature/heidi-fabian-prueba] docs: agregar objetivos con Git y GitHub
+  main                        615b5ba [origin/main: behind 57] Repositorio de Evaluacion 2da Quincena
+PS C:\evaluacion\CoE---Evaluaci-n> git branch --set-upstream-to=origin/feature/eval2-heidi-fabian
+branch 'feature/eval2-heidi-fabian' set up to track 'origin/feature/eval2-heidi-fabian'.
+PS C:\evaluacion\CoE---Evaluaci-n> git branch -vv
+* feature/eval2-heidi-fabian  2e00381 [origin/feature/eval2-heidi-fabian] docs: agregar datos generales evaluacion 2
+  feature/heidi-fabian-prueba 3237691 [origin/feature/heidi-fabian-prueba] docs: agregar objetivos con Git y GitHub
+  main                        615b5ba [origin/main: behind 57] Repositorio de Evaluacion 2da Quincena
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is up to date with 'origin/feature/eval2-heidi-fabian'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/heidi_fabian.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\evaluacion\CoE---Evaluaci-n> git add participantes/heidi_fabian.md
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is up to date with 'origin/feature/eval2-heidi-fabian'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/heidi_fabian.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+
+PS C:\evaluacion\CoE---Evaluaci-n> git commit -m "docs: agregar aprendizajes primera evaluacion"
+[feature/eval2-heidi-fabian b3c9fbf] docs: agregar aprendizajes primera evaluacion
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+PS C:\evaluacion\CoE---Evaluaci-n> git push origin feature/eval2-heidi-fabian
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 638 bytes | 638.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   2e00381..b3c9fbf  feature/eval2-heidi-fabian -> feature/eval2-heidi-fabian
+PS C:\evaluacion\CoE---Evaluaci-n> git add .
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is up to date with 'origin/feature/eval2-heidi-fabian'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   borrador.txt
+        new file:   borrador_prueba.txt
+        new file:   notas.txt
+        modified:   participantes/heidi_fabian.md
+
+PS C:\evaluacion\CoE---Evaluaci-n> git restore --staged
+fatal: you must specify path(s) to restore
+PS C:\evaluacion\CoE---Evaluaci-n> git restore --staged borrador.txt
+PS C:\evaluacion\CoE---Evaluaci-n> git restore --staged borrador_prueba.txt
+PS C:\evaluacion\CoE---Evaluaci-n> git restore --staged notas.txt
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is up to date with 'origin/feature/eval2-heidi-fabian'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/heidi_fabian.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+
+PS C:\evaluacion\CoE---Evaluaci-n> git commit -m "docs: agregar comandos clave"
+[feature/eval2-heidi-fabian f616b94] docs: agregar comandos clave
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+PS C:\evaluacion\CoE---Evaluaci-n> git push origin feature/eval2-heidi-fabian
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 824 bytes | 824.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   b3c9fbf..f616b94  feature/eval2-heidi-fabian -> feature/eval2-heidi-fabian
+PS C:\evaluacion\CoE---Evaluaci-n> git fetch --all
+>> 
+remote: Enumerating objects: 33, done.
+remote: Counting objects: 100% (33/33), done.
+remote: Compressing objects: 100% (19/19), done.
+remote: Total 32 (delta 11), reused 25 (delta 4), pack-reused 0 (from 0)
+Unpacking objects: 100% (32/32), 3.28 KiB | 13.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+ * [new branch]      feature/eval2-alexis-pompa -> origin/feature/eval2-alexis-pompa
+ * [new branch]      feature/eval2-braulio-nava -> origin/feature/eval2-braulio-nava
+ * [new branch]      feature/eval2-jose-gil -> origin/feature/eval2-jose-gil
+ * [new branch]      feature/eval2-rosa-sanchez -> origin/feature/eval2-rosa-sanchez
+PS C:\evaluacion\CoE---Evaluaci-n> git log --oneline --all --decorate
+12ea5e2 (origin/feature/eval2-alexis-pompa) Comandos clave
+f616b94 (HEAD -> feature/eval2-heidi-fabian, origin/feature/eval2-heidi-fabian) docs: agregar comandos clave
+f8cbbb9 (origin/feature/eval2-braulio-nava) Mis comandos clave
+ceff351 (origin/feature/eval2-rosa-sanchez) cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+7323ef0 Lo que aprendí
+b3c9fbf docs: agregar aprendizajes primera evaluacion
+2efc021 (origin/feature/eval2-jose-gil) Se crea participantes/jose-gil.md y se añade título y Datos Personales
+8a7a197 Lo que aprendí en la escuela de botes es...
+1c6ee86 Datos generales
+2e00381 docs: agregar datos generales evaluacion 2
+7df228a Datos Generales
+3295b8e (origin/feature-develop2) Evaluacion 2 de GitHub
+7677971 (origin/develop) Examen 2
+69acde4 (origin/feature-evaluation) KPIs
+3237691 (origin/feature/heidi-fabian-prueba, feature/heidi-fabian-prueba) docs: agregar objetivos con Git y GitHub
+:
+12ea5e2 (origin/feature/eval2-alexis-pompa) Comandos clave
+f616b94 (HEAD -> feature/eval2-heidi-fabian, origin/feature/eval2-heidi-fabian) docs: agregar comandos clave
+f8cbbb9 (origin/feature/eval2-braulio-nava) Mis comandos clave
+ceff351 (origin/feature/eval2-rosa-sanchez) cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+7323ef0 Lo que aprendí
+b3c9fbf docs: agregar aprendizajes primera evaluacion
+2efc021 (origin/feature/eval2-jose-gil) Se crea participantes/jose-gil.md y se añade título y Datos Personales
+8a7a197 Lo que aprendí en la escuela de botes es...
+1c6ee86 Datos generales
+2e00381 docs: agregar datos generales evaluacion 2
+7df228a Datos Generales
+3295b8e (origin/feature-develop2) Evaluacion 2 de GitHub
+7677971 (origin/develop) Examen 2
+69acde4 (origin/feature-evaluation) KPIs
+3237691 (origin/feature/heidi-fabian-prueba, feature/heidi-fabian-prueba) docs: agregar objetivos con Git y GitHub
+131709f docs: agregar aprendizajes del curso
+700659e docs: agregar herramientas
+3e807ae docs: agregar experiencia
+f90380d docs: agregar datos generales
+64146ed (origin/main, origin/HEAD) Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+:
+12ea5e2 (origin/feature/eval2-alexis-pompa) Comandos clave
+f616b94 (HEAD -> feature/eval2-heidi-fabian, origin/feature/eval2-heidi-fabian) docs: agregar comandos clave
+f8cbbb9 (origin/feature/eval2-braulio-nava) Mis comandos clave
+ceff351 (origin/feature/eval2-rosa-sanchez) cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+7323ef0 Lo que aprendí
+b3c9fbf docs: agregar aprendizajes primera evaluacion
+2efc021 (origin/feature/eval2-jose-gil) Se crea participantes/jose-gil.md y se añade título y Datos Personales
+8a7a197 Lo que aprendí en la escuela de botes es...
+1c6ee86 Datos generales
+2e00381 docs: agregar datos generales evaluacion 2
+7df228a Datos Generales
+3295b8e (origin/feature-develop2) Evaluacion 2 de GitHub
+7677971 (origin/develop) Examen 2
+69acde4 (origin/feature-evaluation) KPIs
+3237691 (origin/feature/heidi-fabian-prueba, feature/heidi-fabian-prueba) docs: agregar objetivos con Git y GitHub
+131709f docs: agregar aprendizajes del curso
+700659e docs: agregar herramientas
+3e807ae docs: agregar experiencia
+f90380d docs: agregar datos generales
+64146ed (origin/main, origin/HEAD) Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+8c03353 (origin/feature/braulio-nava-prueba) jaja
+4f0c324 Update objectives section in braulio-nava-test.md
+fbe4978 (origin/develop-old) Merge pull request #12 from DH505368/feature/AUPT
+PS C:\evaluacion\CoE---Evaluaci-n> git fetch --all
+>> 
+remote: Enumerating objects: 11, done.
+remote: Counting objects: 100% (11/11), done.
+remote: Compressing objects: 100% (5/5), done.
+remote: Total 7 (delta 1), reused 7 (delta 1), pack-reused 0 (from 0)
+Unpacking objects: 100% (7/7), 1.02 KiB | 58.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   7677971..6f97088  develop    -> origin/develop
+   ceff351..88d95bb  feature/eval2-rosa-sanchez -> origin/feature/eval2-rosa-sanchez
+PS C:\evaluacion\CoE---Evaluaci-n> git log HEAD..origin/develop --oneline
+6f97088 (origin/develop) Codigo del día
+PS C:\evaluacion\CoE---Evaluaci-n> git log -1 --stat origin/develop
+commit 6f97088b8fbd4cd48c96747ce64be9ccc89114d4 (origin/develop)
+Author: HERNANDEZ PEREZ DIEGO FRANCISCO <RRG-63883@profuturo-gnp.net>
+Date:   Wed Dec 23 10:56:44 2026 -0600
+
+    Codigo del día
+
+ CODIGO_DEL_DIA.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is up to date with 'origin/feature/eval2-heidi-fabian'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\evaluacion\CoE---Evaluaci-n> git merge origin/develop
+Merge made by the 'ort' strategy.
+ CODIGO_DEL_DIA.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+ create mode 100644 CODIGO_DEL_DIA.md
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is ahead of 'origin/feature/eval2-heidi-fabian' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is ahead of 'origin/feature/eval2-heidi-fabian' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/heidi_fabian.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\evaluacion\CoE---Evaluaci-n> git add participantes/heidi_fabian.md
+PS C:\evaluacion\CoE---Evaluaci-n> git status
+On branch feature/eval2-heidi-fabian
+Your branch is ahead of 'origin/feature/eval2-heidi-fabian' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/heidi_fabian.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        borrador_prueba.txt
+        notas.txt
+
+PS C:\evaluacion\CoE---Evaluaci-n> git commit -m "docs: agregar codigo del dia"
+[feature/eval2-heidi-fabian 6d23897] docs: agregar codigo del dia
+ 1 file changed, 5 insertions(+)
+PS C:\evaluacion\CoE---Evaluaci-n> git push origin feature/eval2-heidi-fabian
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 14 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (6/6), 765 bytes | 765.00 KiB/s, done.
+Total 6 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 2 local objects.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   f616b94..6d23897  feature/eval2-heidi-fabian -> feature/eval2-heidi-fabian
+PS C:\evaluacion\CoE---Evaluaci-n> git fetch --all
+remote: Enumerating objects: 39, done.
+remote: Counting objects: 100% (39/39), done.
+remote: Compressing objects: 100% (12/12), done.
+remote: Total 26 (delta 11), reused 24 (delta 9), pack-reused 0 (from 0)
+Unpacking objects: 100% (26/26), 3.60 KiB | 19.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   12ea5e2..6ce3964  feature/eval2-alexis-pompa -> origin/feature/eval2-alexis-pompa
+   f8cbbb9..b982e1b  feature/eval2-braulio-nava -> origin/feature/eval2-braulio-nava
+   2efc021..b51e3b0  feature/eval2-jose-gil -> origin/feature/eval2-jose-gil
+   88d95bb..72f4afb  feature/eval2-git log HEAD..origin/develop --oneline
+PS C:\evaluacion\CoE---Evaluaci-n> 
+PS C:\evaluacion\CoE---Evaluaci-n> git log HEAD..origin/develop --oneline
+
+PS C:\evaluacion\CoE---Evaluaci-n> git log origin/develop..HEAD --oneline
+
+6d23897 (HEAD -> feature/eval2-heidi-fabian, origin/feature/eval2-heidi-fabian) docs: agregar codigo del dia
+b0de740 Merge remote-tracking branch 'origin/develop' into feature/eval2-heidi-fabian :wq# the commit.
+f616b94 docs: agregar comandos clave
+b3c9fbf docs: agregar aprendizajes primera evaluacion
+2e00381 docs: agregar datos generales evaluacion 2
+PS C:\evaluacion\CoE---Evaluaci-n> git log --oneline --graph --all
+* 6d23897 (HEAD -> feature/eval2-heidi-fabian, origin/feature/eval2-heidi-fabian) docs: agregar codigo del dia
+*   b0de740 Merge remote-tracking branch 'origin/develop' into feature/eval2-heidi-fabian :wq# the commit.
+|\  
+* | f616b94 docs: agregar comandos clave
+* | b3c9fbf docs: agregar aprendizajes primera evaluacion
+* | 2e00381 docs: agregar datos generales evaluacion 2
+| | * b982e1b (origin/feature/eval2-braulio-nava) codigo del día, se me había olvidado, jaja
+| | *   2252841 Merge remote-tracking branch 'origin/develop' into feature/eval2-braulio-nava Trayendo el código del día a mi rama
+| | |\  
+| | |/  
+| |/|   
+| | * f8cbbb9 Mis comandos clave
+| | * 8a7a197 Lo que aprendí en la escuela de botes es...
+| | * 7df228a Datos Generales
+| |/  
+|/|   
+| | *   72f4afb (origin/feature/eval2-rosa-sanchez) Merge remote-tracking branch 'origin/develop' into feature/eval2-rosa-sanchez
+| | |\  
+| | |/  
+| |/|   
+| | * fcebca0 agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tranqui
+PS C:\evaluacion\CoE---Evaluaci-n> 

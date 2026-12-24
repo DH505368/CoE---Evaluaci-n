@@ -1,0 +1,701 @@
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/braulio-nava-prueba
+Your branch is up to date with 'origin/feature/braulio-nava-prueba'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -r 
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/feature-evaluation
+  origin/feature/AUPT
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/heidi-fabian
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+  origin/revert-2-feature/alexis-pompa
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git fetch --all
+remote: Enumerating objects: 35, done.
+remote: Counting objects: 100% (19/19), done.
+remote: Compressing objects: 100% (4/4), done.
+remote: Total 35 (delta 14), reused 19 (delta 14), pack-reused 16 (from 1)
+Unpacking objects: 100% (35/35), 16.80 KiB | 44.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   fbe4978..7677971  develop            -> origin/develop
+ * [new branch]      develop-old        -> origin/develop-old
+ * [new branch]      feature-develop2   -> origin/feature-develop2
+   20a60e2..69acde4  feature-evaluation -> origin/feature-evaluation
+ * [new branch]      feature/heidi-fabian-prueba -> origin/feature/heidi-fabian-prueba
+   ccac807..64146ed  main               -> origin/main
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/AUPT
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+  origin/revert-2-feature/alexis-pompa
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch feature/eval2-braulio-nava origin/develop        
+branch 'feature/eval2-braulio-nava' set up to track 'origin/develop'.
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch
+* feature/braulio-nava-prueba
+  feature/eval2-braulio-nava
+  main
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git switch feature/eval2-braulio-nava
+Deletion of directory '.github/agents' failed. Should I try again? (y/n) y
+Deletion of directory '.github/agents' failed. Should I try again? (y/n) y
+Deletion of directory '.github/agents' failed. Should I try again? (y/n) y
+Deletion of directory '.github/agents' failed. Should I try again? (y/n) y
+Deletion of directory '.github/agents' failed. Should I try again? (y/n) y
+Deletion of directory '.github/agents' failed. Should I try again? (y/n) y
+Deletion of directory '.github/agents' failed. Should I try again? (y/n) n
+Deletion of directory '.github/workflows' failed. Should I try again? (y/n) n
+Deletion of directory 'evaluaciones' failed. Should I try again? (y/n) n
+Deletion of directory 'evidencia' failed. Should I try again? (y/n) n
+Deletion of directory 'participantes' failed. Should I try again? (y/n) n
+Updating files: 100% (22/22), done.
+Switched to branch 'feature/eval2-braulio-nava'
+Your branch is up to date with 'origin/develop'.
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/develop'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git develop --oneline main..origin/develop
+git: 'develop' is not a git command. See 'git --help'.
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git log --oneline develop..origin/develop 
+fatal: ambiguous argument 'develop..origin/develop': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git fetch --all                          
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -vv 
+  feature/braulio-nava-prueba 8c03353 [origin/feature/braulio-nava-prueba] jaja
+* feature/eval2-braulio-nava  7677971 [origin/develop] Examen 2
+  main                        ccac807 [origin/main: behind 35] Merge pull request #7 from DH505368/feature/jose-gil
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git log --oneline develop..origin/develop
+fatal: ambiguous argument 'develop..origin/develop': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git log --oneline HEAD..origin/develop
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -d braulio-nava-prueba
+error: branch 'braulio-nava-prueba' not found
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -d feature/braulio-nava-prueba
+warning: deleting branch 'feature/braulio-nava-prueba' that has been merged to
+         'refs/remotes/origin/feature/braulio-nava-prueba', but not yet merged to HEAD
+Deleted branch feature/braulio-nava-prueba (was 8c03353).
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch
+* feature/eval2-braulio-nava
+  main
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push -u origin feature/eval2-braulio-nava
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: 
+remote: Create a pull request for 'feature/eval2-braulio-nava' on GitHub by visiting:
+remote:      https://github.com/DH505368/CoE---Evaluaci-n/pull/new/feature/eval2-braulio-nava
+remote: 
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ * [new branch]      feature/eval2-braulio-nava -> feature/eval2-braulio-nava
+branch 'feature/eval2-braulio-nava' set up to track 'origin/feature/eval2-braulio-nava'.
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -vv
+* feature/eval2-braulio-nava 7677971 [origin/feature/eval2-braulio-nava] Examen 2
+  main                       ccac807 [origin/main: behind 35] Merge pull request #7 from DH505368/feature/jose-gil
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/AUPT
+  origin/feature/alexis-pompa
+  origin/feature/braulio-nava
+  origin/feature/braulio-nava-prueba
+  origin/feature/eval2-braulio-nava
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+  origin/revert-2-feature/alexis-pompa
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push origin --delete origin/feature/braulio-nava           
+error: unable to delete 'origin/feature/braulio-nava': remote ref does not exist
+error: failed to push some refs to 'https://github.com/DH505368/CoE---Evaluaci-n.git'
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push origin --delete feature/braulio-nava
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ - [deleted]         feature/braulio-nava
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push origin --delete feature/braulio-nava-prueba
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+ - [deleted]         feature/braulio-nava-prueba
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -r
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/AUPT
+  origin/feature/alexis-pompa
+  origin/feature/eval2-braulio-nava
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+  origin/revert-2-feature/alexis-pompa
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status                                          
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        notas.txt
+        participantes/
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        borrador.txt
+        notas.txt
+        participantes/
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status       
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+        participantes/
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git add participantes/braulio_nava.md
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   participantes/braulio_nava.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git commit -m "Datos Generales"
+[feature/eval2-braulio-nava 7df228a] Datos Generales
+ 1 file changed, 5 insertions(+)
+ create mode 100644 participantes/braulio_nava.md
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 413 bytes | 413.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   7677971..7df228a  feature/eval2-braulio-nava -> feature/eval2-braulio-nava
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -vv
+* feature/eval2-braulio-nava 7df228a [origin/feature/eval2-braulio-nava] Datos Generales
+  main                       ccac807 [origin/main: behind 35] Merge pull request #7 from DH505368/feature/jose-gil
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   participantes/braulio_nava.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git add participantes/braulio_nava.md
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/braulio_nava.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git commit -m "Lo que aprendí en la escuela de botes es..."
+[feature/eval2-braulio-nava 8a7a197] Lo que aprendí en la escuela de botes es...
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 632 bytes | 316.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   7df228a..8a7a197  feature/eval2-braulio-nava -> feature/eval2-braulio-nava
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git add .
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   notas.txt
+        modified:   participantes/braulio_nava.md
+
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git restore --staged notas.txt
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/braulio_nava.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git commit "Mis comandos clave"
+error: pathspec 'Mis comandos clave' did not match any file(s) known to git
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git commit -m "Mis comandos clave"
+[feature/eval2-braulio-nava f8cbbb9] Mis comandos clave
+ 1 file changed, 11 insertions(+), 1 deletion(-)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 890 bytes | 890.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   8a7a197..f8cbbb9  feature/eval2-braulio-nava -> feature/eval2-braulio-nava
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git fetch --all
+remote: Enumerating objects: 40, done.
+remote: Counting objects: 100% (40/40), done.
+remote: Compressing objects: 100% (25/25), done.
+remote: Total 39 (delta 13), reused 30 (delta 4), pack-reused 0 (from 0)
+Unpacking objects: 100% (39/39), 4.12 KiB | 12.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   7677971..6f97088  develop                -> origin/develop
+ * [new branch]      feature/eval2-alexis-pompa -> origin/feature/eval2-alexis-pompa
+ * [new branch]      feature/eval2-heidi-fabian -> origin/feature/eval2-heidi-fabian
+ * [new branch]      feature/eval2-jose-gil -> origin/feature/eval2-jose-gil
+ * [new branch]      feature/eval2-rosa-sanchez -> origin/feature/eval2-rosa-sanchez
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git log --oneline 7677971..origin/develop
+6f97088 (origin/develop) Codigo del día
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git diff 7677971 origin/develop
+diff --git a/CODIGO_DEL_DIA.md b/CODIGO_DEL_DIA.md
+new file mode 100644
+index 0000000..a088fca
+--- /dev/null
++++ b/CODIGO_DEL_DIA.md
+@@ -0,0 +1,4 @@
++## Código del día
++COE-EVAL2-7K4Q
++
++SI NO LO TERMINAN, DEBEN CHILAQUILES
+\ No newline at end of file
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -r             
+  origin/HEAD -> origin/main
+  origin/develop
+  origin/develop-old
+  origin/feature-develop2
+  origin/feature-evaluation
+  origin/feature/AUPT
+  origin/feature/alexis-pompa
+  origin/feature/eval2-alexis-pompa
+  origin/feature/eval2-braulio-nava
+  origin/feature/eval2-heidi-fabian
+  origin/feature/eval2-jose-gil
+  origin/feature/eval2-rosa-sanchez
+  origin/feature/heidi-fabian
+  origin/feature/heidi-fabian-prueba
+  origin/feature/jose-gil
+  origin/feature/rosa-sanchez
+  origin/feature/rosa-sanchez-4
+  origin/feature/uriel-tejeda
+  origin/main
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git diff feature/eval2-braulio-nava..develop         
+fatal: ambiguous argument 'feature/eval2-braulio-nava..develop': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git diff feature/eval2-braulio-nava..origin/develop
+diff --git a/CODIGO_DEL_DIA.md b/CODIGO_DEL_DIA.md
+new file mode 100644
+index 0000000..a088fca
+--- /dev/null
++++ b/CODIGO_DEL_DIA.md
+@@ -0,0 +1,4 @@
++## Código del día
++COE-EVAL2-7K4Q
++
++SI NO LO TERMINAN, DEBEN CHILAQUILES
+\ No newline at end of file
+diff --git a/participantes/braulio_nava.md b/participantes/braulio_nava.md
+deleted file mode 100644
+index 018e024..0000000
+--- a/participantes/braulio_nava.md
++++ /dev/null
+:
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch
+* feature/eval2-braulio-nava
+  main
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git merge origin/develop
+Merge made by the 'ort' strategy.
+ CODIGO_DEL_DIA.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+ create mode 100644 CODIGO_DEL_DIA.md
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (2/2), 375 bytes | 375.00 KiB/s, done.
+Total 2 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   f8cbbb9..2252841  feature/eval2-braulio-nava -> feature/eval2-braulio-nava
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git fetch --all
+remote: Enumerating objects: 28, done.
+remote: Counting objects: 100% (28/28), done.
+remote: Compressing objects: 100% (8/8), done.
+remote: Total 18 (delta 7), reused 17 (delta 6), pack-reused 0 (from 0)
+Unpacking objects: 100% (18/18), 2.61 KiB | 15.00 KiB/s, done.
+From https://github.com/DH505368/CoE---Evaluaci-n
+   12ea5e2..6ce3964  feature/eval2-alexis-pompa -> origin/feature/eval2-alexis-pompa
+   2efc021..b51e3b0  feature/eval2-jose-gil -> origin/feature/eval2-jose-gil
+   88d95bb..fcebca0  feature/eval2-rosa-sanchez -> origin/feature/eval2-rosa-sanchez
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git log --oneline HEAD..origin/develop
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git add participantes/braulio_nava.md
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   participantes/braulio_nava.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git commit -m "codigo del día, se me había olvidado, jaja"
+[feature/eval2-braulio-nava b982e1b] codigo del día, se me había olvidado, jaja
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 408 bytes | 408.00 KiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   2252841..b982e1b  feature/eval2-braulio-nava -> feature/eval2-braulio-nava
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch                         
+* feature/eval2-braulio-nava
+  main
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git diff feature/eval2-braulio-nava..origin/develop
+diff --git a/participantes/braulio_nava.md b/participantes/braulio_nava.md
+deleted file mode 100644
+index 24a4633..0000000
+--- a/participantes/braulio_nava.md
++++ /dev/null
+@@ -1,21 +0,0 @@
+-# Braulio Nava
+-
+-## Datos generales
+-- BN505982
+-- origin/feature/eval2-braulio-nava
+-
+-## Lo que aprendí de la primera evaluación
+-- No sabía a que rama seguía y se hizo un desmadre xd, eso se corrige configurando el upstream, al hacer el primer push puedes hacer git push -u origin normbre-rama y con eso queda
+-- Agregué cosas que no debía en el add, jajaa, sólo hay que tener cuidado que poner en el add en lugar de hacerlo de forma generalizada con un punto
+-
+-## Mis comandos clave
+-| Comando | ¿Cuándo lo uso? |
+-|-----|-----|
+-|git add | Qué quieres agregar al commit|
+-|git branch -r | Para ver que branches remotas existen|
+-|git branch -vv| Yo lo uso para ver en qué rama local estoy y a cual sigue en el remoto, no sé si tenga otra función, yo lo uso pa eso nomás|
+-|git status | Mi mejor amigo, jaja. Para ver que ha cambiado o que falta agregar al commit, también muestra en que rama estoy y si está al día con la remota |
+-| git branch -u rama-que-quiero-seguir | Así configuro yo el upstream |
+-
+-## Código del día 
+-COE-EVAL2-7K4Q
+\ No newline at end of file
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git log --oneline origin/develop..feature/eval2-braulio-nava
+b982e1b (HEAD -> feature/eval2-braulio-nava, origin/feature/eval2-braulio-nava) codigo del día, se me había olvidado, jaja
+2252841 Merge remote-tracking branch 'origin/develop' into feature/eval2-braulio-nava Trayendo el código del día a mi rama
+f8cbbb9 Mis comandos clave
+8a7a197 Lo que aprendí en la escuela de botes es...
+7df228a Datos Generales
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git log --oneline --graph --all
+* b982e1b (HEAD -> feature/eval2-braulio-nava, origin/feature/eval2-braulio-nava) codigo del día, se me había olvidado, jaja
+*   2252841 Merge remote-tracking branch 'origin/develop' into feature/eval2-braulio-nava Trayendo el código del día a mi rama
+|\  
+* | f8cbbb9 Mis comandos clave
+* | 8a7a197 Lo que aprendí en la escuela de botes es...
+* | 7df228a Datos Generales
+| | * 6ce3964 (origin/feature/eval2-alexis-pompa) Codigo del dia
+| | *   b961f85 Merge remote-tracking branch 'origin/develop' into feature/eval2-alexis-pompa
+| | |\  
+| | |/  
+| |/|   
+| * | 6f97088 (origin/develop) Codigo del día
+|/ /  
+| * 12ea5e2 Comandos clave
+| * 7323ef0 Lo que aprendí
+| * 1c6ee86 Datos generales
+|/  
+| * b51e3b0 (origin/feature/eval2-jose-gil) Se agrega 'Mis comandos clave' a jose_gil.md
+| * 2fa4ec9 Se agrega sección 'Lo que aprendí de la primera evaluación' en jose-gil.md
+| * 2efc021 Se crea participantes/jose-gil.md y se añade título y Datos Personales
+|/  
+| * fcebca0 (origin/feature/eval2-rosa-sanchez) agrgeue otra seccion para mis comandos claves, ahi prepare un archivo que no debia lo saque asi que todo tranqui
+| * 88d95bb agregue otra seccion de lo que aprendi al archivo md
+| * ceff351 cree un archivo md, donde voy a ir llevando varias secciones de mis datos
+|/  
+| * f616b94 (origin/feature/eval2-heidi-fabian) docs: agregar comandos clave
+| * b3c9fbf docs: agregar aprendizajes primera evaluacion
+| * 2e00381 docs: agregar datos generales evaluacion 2
+|/  
+| * 3295b8e (origin/feature-develop2) Evaluacion 2 de GitHub
+|/  
+* 7677971 Examen 2
+| * 69acde4 (origin/feature-evaluation) KPIs
+| | * 3237691 (origin/feature/heidi-fabian-prueba) docs: agregar objetivos con Git y GitHub
+| | * 131709f docs: agregar aprendizajes del curso
+| | * 700659e docs: agregar herramientas
+| | * 3e807ae docs: agregar experiencia
+| | * f90380d docs: agregar datos generales
+| |/  
+|/|   
+* |   fbe4978 (origin/develop-old) Merge pull request #12 from DH505368/feature/AUPT
+|\ \  
+| * | 0a517e3 (origin/feature/AUPT) Golas
+| * | a0c0c68 Learning
+| * | 787f9f3 x-perince
+| * | 8f9c3df Práctica
+| * | ec2f680 Práctica
+* | |   ab1bfc1 Merge pull request #13 from DH505368/feature/rosa-sanchez-4
+|\ \ \  
+| * | | 0e3f97f (origin/feature/rosa-sanchez-4) agregue tonteria y mendia
+| * | |   5248881 Merge remote-tracking branch 'origin/develop' into feature/rosa-sanchez-4
+| |\ \ \  
+| |/ / /  
+|/| | |   
+| * | | 46c20c5 agregue espacio
+| * | | eda684b agrege aprendizaje
+| * | | f3c7f3b se agregaron las herramientas que utilizo
+| * | | 9ca4493 se agregaron las experiencias actualizadas
+| * | | c0f41a9 se agrego datos generales completos
+| |/ /  
+| | | *   64146ed (origin/main, origin/HEAD) Merge pull request #14 from DH505368/feature/braulio-nava-prueba
+| | | |\  
+| | | | * 8c03353 jaja
+| | | | * 4f0c324 Update objectives section in braulio-nava-test.md
+| | | | *   fc50fdd Merge remote-tracking branch 'origin/develop' into feature/braulio-nava-prueba
+| | | | |\  
+| |_|_|_|/  
+|/| | | |   
+* | | | | 46e0dbd cambio prueba en rosa_sanchez.md
+|/ / / /  
+| | | * 3e0e6fd Objetivos
+| | | * 93aa97b Aprendizajes del curso
+| | | * ddf5ca8 Herramientas que utilizo
+| | | * d50902d Experiencia añadida
+| | | * 3021bfc Datos Generales agregados
+| |_|/  
+|/| |   
+| | | * 0047058 (origin/feature/uriel-tejeda) Goals
+| | | *   83c74ad Resolucion de conflictos
+| | | |\  
+| |_|_|/  
+|/| | |   
+* | | | 64c130b Ejercicios Extras
+|/ / /  
+* | |   20a60e2 Merge pull request #9 from DH505368/feature/heidi-fabian
+|\ \ \  
+| * \ \   f64b36f (origin/feature/heidi-fabian) Merge remote-tracking branch 'origin/develop' into feature/heidi-fabian
+| |\ \ \  
+| * | | | bb6961c Cambio
+| * | | | 1cda23e agregué objetivos
+| * | | | cc1ef9b agregué aprendizajes del curso
+| * | | | d6a3b64 se agregó herramientas
+| * | | | 8eb140c se agregó experiencia
+| * | | | 2c1d835 feat: agrega perfil con datos generales
+* | | | |   16fc810 Merge pull request #8 from DH505368/feature/rosa-sanchez
+|\ \ \ \ \  
+| * | | | | ae8307e (origin/feature/rosa-sanchez) Cambio
+| * | | | | 09aa6dc fese_2_me_falto_agregar_mi_infor_perosnal_perdon_ya_la_agregue
+| * | | | | a8c777d fese_2_agregue_objetivos
+| * | | | | bdd35d9 fese_2_agregue_aprendizaje
+| * | | | | 04700d2 fese_2_agregue herramiento que utilizo
+| * | | | | 6777ae9 fese_2_agreguenota experiencia
+| |/ / / /  
+* | | | |   c95a063 Merge pull request #5 from DH505368/feature/jose-gil
+|\ \ \ \ \  
+* \ \ \ \ \   66dca52 Merge pull request #4 from DH505368/feature/braulio-nava
+|\ \ \ \ \ \  
+| |_|_|/ / /  
+|/| | | | |   
+| * | | | | 0bf3ef3 Fase 3
+| * | | | | 0f2d58b Cambio
+| * | | | | b8d09ae Objetivos con Github
+| * | | | | 3222955 aprendizajes del curso
+| * | | | | 35d8a3f Herramientas que utilizo
+| * | | | | 9c67fa3 experiencia
+* | | | | | b479ce2 Codigo
+| | | | | * 7552ff3 LEARNING
+| | | | | * dc81465 Toolsss
+| | | | | * 4db311f Tools
+| | | | | * f26d42a Experiencia
+| | | | | * bd948d9 Datos
+| | | | |/  
+| | | | *   ccac807 (main) Merge pull request #7 from DH505368/feature/jose-gil
+| | | | |\  
+| | | |_|/  
+| | |/| |   
+| | * | | ecb5446 (origin/feature/jose-gil) Cambio
+| | * | | a3be436 Se llena sección Objetivos con Git/GitHub en participantes/jose-gil.md
+| | * | | 02172a5 Se llena sección Aprendizajes del curso en participantes/jose-gil.md
+| | * | | 888d5e7 Se llena sección Herramientas que utilizo en participantes/jose-gil.md
+| | * | | b32240f Se llena secciónn de experiencia en articipantes/jose-gil.md
+| | * | | 45a26b3 Se crea participantes/jose-gil.md y se llena Título y Datos Generales
+| | |/ /  
+| | | *   52d3d4c Merge pull request #3 from DH505368/revert-2-feature/alexis-pompa
+| | | |\  
+| | | | * cda0be6 (origin/revert-2-feature/alexis-pompa) Revert "Feature/alexis pompa"
+| | | |/  
+| | | *   966474e Merge pull request #2 from DH505368/feature/alexis-pompa
+| | | |\  
+| | | | * 6d05bbd (origin/feature/alexis-pompa) Cambio
+| | | | * 8d48688 Cambio
+| | | | * 4975ada Cambio
+| |_|_|/  
+|/| | |   
+* | | | 0323c5f Objetivos
+* | | | d6453d2 Aprendizajes
+* | | | ca950b0 Herramienta
+* | | | 955b049 Experiencia
+* | | | c8ffe8d Datos generales
+| |/ /  
+|/| |   
+| | * f42f663 Delete participantes/braulio_nava.md
+| | * 2831a3e Merge pull request #1 from DH505368/feature/braulio-nava
+| |/| 
+|/|/  
+| * a3590ff Delete participantes/borrador.txt
+| * 497b4da Title & General Data
+|/  
+* 615b5ba Repositorio de Evaluacion 2da Quincena
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> 
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git branch -a
+* feature/eval2-braulio-nava
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/develop-old
+  remotes/origin/feature-develop2
+  remotes/origin/feature-evaluation
+  remotes/origin/feature/AUPT
+  remotes/origin/feature/alexis-pompa
+  remotes/origin/feature/eval2-alexis-pompa
+  remotes/origin/feature/eval2-braulio-nava
+  remotes/origin/feature/eval2-heidi-fabian
+  remotes/origin/feature/eval2-jose-gil
+  remotes/origin/feature/eval2-rosa-sanchez
+  remotes/origin/feature/heidi-fabian
+  remotes/origin/feature/heidi-fabian-prueba
+  remotes/origin/feature/jose-gil
+  remotes/origin/feature/rosa-sanchez
+  remotes/origin/feature/rosa-sanchez-4
+  remotes/origin/feature/uriel-tejeda
+  remotes/origin/main
+  remotes/origin/revert-2-feature/alexis-pompa
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   CONTRIBUTORS.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git add CONTRIBUTORS.md
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git status
+On branch feature/eval2-braulio-nava
+Your branch is up to date with 'origin/feature/eval2-braulio-nava'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   CONTRIBUTORS.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notas.txt
+
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git commit -m "Mi nombre en CONTRIBUTORS para crear conflicto, jeje"
+[feature/eval2-braulio-nava 89dde3a] Mi nombre en CONTRIBUTORS para crear conflicto, jeje
+ 1 file changed, 2 insertions(+)
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 385 bytes | 385.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/DH505368/CoE---Evaluaci-n.git
+   b982e1b..89dde3a  feature/eval2-braulio-nava -> feature/eval2-braulio-nava
+PS C:\Users\BN505982\OneDrive - Profuturo\Documentos\Github\CoE---Evaluaci-n> 
